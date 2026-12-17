@@ -1,0 +1,5602 @@
+[
+  {
+    "id": 1,
+    "word": "a",
+    "meaning": "하나의",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 2,
+    "word": "about",
+    "meaning": "~에 대하여, 약",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 3,
+    "word": "above",
+    "meaning": "~보다 위에",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 4,
+    "word": "across",
+    "meaning": "~을 가로질러",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 5,
+    "word": "act",
+    "meaning": "행동하다, 연기하다",
+    "cafe": 8,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 6,
+    "word": "add",
+    "meaning": "더하다",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 7,
+    "word": "address",
+    "meaning": "주소",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 8,
+    "word": "adult",
+    "meaning": "어른",
+    "cafe": 6,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 9,
+    "word": "afraid",
+    "meaning": "두려워하는",
+    "cafe": 5,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 10,
+    "word": "after",
+    "meaning": "~후에",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 11,
+    "word": "afternoon",
+    "meaning": "오후",
+    "cafe": 4,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 12,
+    "word": "again",
+    "meaning": "다시",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 13,
+    "word": "against",
+    "meaning": "~에 반대하여",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 14,
+    "word": "age",
+    "meaning": "나이",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 15,
+    "word": "ago",
+    "meaning": "(지금부터) ~전에",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 16,
+    "word": "agree",
+    "meaning": "동의하다",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 17,
+    "word": "ahead",
+    "meaning": "앞으로, 앞에",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 18,
+    "word": "air",
+    "meaning": "공기",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 19,
+    "word": "airplane (aeroplane)",
+    "meaning": "비행기",
+    "cafe": 3,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 20,
+    "word": "album",
+    "meaning": "앨범",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 21,
+    "word": "all",
+    "meaning": "모든, 전부",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 22,
+    "word": "almost",
+    "meaning": "거의",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 23,
+    "word": "alone",
+    "meaning": "혼자",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 24,
+    "word": "along",
+    "meaning": "~을 따라",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 25,
+    "word": "already",
+    "meaning": "이미, 벌써",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 26,
+    "word": "alright",
+    "meaning": "괜찮아, 무사한",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 27,
+    "word": "also",
+    "meaning": "또한",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 28,
+    "word": "always",
+    "meaning": "항상",
+    "cafe": 4,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 29,
+    "word": "and",
+    "meaning": "그리고",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 30,
+    "word": "animal",
+    "meaning": "동물",
+    "cafe": 1,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 31,
+    "word": "another",
+    "meaning": "또 하나의, 다른",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 32,
+    "word": "answer",
+    "meaning": "대답, 답하다",
+    "cafe": 2,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 33,
+    "word": "any",
+    "meaning": "아무, 조금이라도",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 34,
+    "word": "apartment",
+    "meaning": "아파트",
+    "cafe": 6,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 35,
+    "word": "apple",
+    "meaning": "사과",
+    "cafe": 0,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 36,
+    "word": "area",
+    "meaning": "지역",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 37,
+    "word": "arm",
+    "meaning": "팔",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 38,
+    "word": "around",
+    "meaning": "~주위에",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 39,
+    "word": "arrive",
+    "meaning": "도착하다",
+    "cafe": 3,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 40,
+    "word": "art",
+    "meaning": "미술, 예술",
+    "cafe": 2,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 41,
+    "word": "as",
+    "meaning": "~로서, ~처럼",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 42,
+    "word": "ask",
+    "meaning": "묻다, 부탁하다",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 43,
+    "word": "at",
+    "meaning": "~에서",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 44,
+    "word": "aunt",
+    "meaning": "이모, 고모",
+    "cafe": 6,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 45,
+    "word": "autumn",
+    "meaning": "가을",
+    "cafe": 7,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 46,
+    "word": "away",
+    "meaning": "멀리 떨어져, 떠나",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 47,
+    "word": "baby",
+    "meaning": "아기",
+    "cafe": 6,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 48,
+    "word": "back",
+    "meaning": "뒤, 등",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 49,
+    "word": "bad",
+    "meaning": "나쁜",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 50,
+    "word": "badminton",
+    "meaning": "배드민턴",
+    "cafe": 8,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 51,
+    "word": "bag",
+    "meaning": "가방",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 52,
+    "word": "bake",
+    "meaning": "굽다",
+    "cafe": 0,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 53,
+    "word": "ball",
+    "meaning": "공",
+    "cafe": 8,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 54,
+    "word": "banana",
+    "meaning": "바나나",
+    "cafe": 0,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 55,
+    "word": "bank",
+    "meaning": "은행",
+    "cafe": 3,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 56,
+    "word": "base",
+    "meaning": "기초, 기지",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 57,
+    "word": "baseball",
+    "meaning": "야구",
+    "cafe": 8,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 58,
+    "word": "basket",
+    "meaning": "바구니",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 59,
+    "word": "basketball",
+    "meaning": "농구",
+    "cafe": 8,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 60,
+    "word": "bat",
+    "meaning": "방망이, 박쥐",
+    "cafe": 8,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 61,
+    "word": "bath",
+    "meaning": "목욕",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 62,
+    "word": "be",
+    "meaning": "~이다, 있다",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 63,
+    "word": "beach",
+    "meaning": "해변",
+    "cafe": 3,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 64,
+    "word": "bear",
+    "meaning": "곰",
+    "cafe": 1,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 65,
+    "word": "beauty",
+    "meaning": "아름다움",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 66,
+    "word": "because",
+    "meaning": "~때문에",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 67,
+    "word": "become",
+    "meaning": "~이 되다",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 68,
+    "word": "bed",
+    "meaning": "침대",
+    "cafe": 6,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 69,
+    "word": "bee",
+    "meaning": "벌",
+    "cafe": 1,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 70,
+    "word": "beef",
+    "meaning": "소고기",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 71,
+    "word": "before",
+    "meaning": "~하기 전에, ~앞에",
+    "cafe": 4,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 72,
+    "word": "begin",
+    "meaning": "시작하다",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 73,
+    "word": "behind",
+    "meaning": "~뒤에",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 74,
+    "word": "believe",
+    "meaning": "믿다",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 75,
+    "word": "bell",
+    "meaning": "종",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 76,
+    "word": "below",
+    "meaning": "~보다 아래에",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 77,
+    "word": "belt",
+    "meaning": "허리띠",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 78,
+    "word": "beside",
+    "meaning": "~옆에",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 79,
+    "word": "between",
+    "meaning": "~사이에",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 80,
+    "word": "big",
+    "meaning": "큰",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 81,
+    "word": "bike",
+    "meaning": "자전거",
+    "cafe": 3,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 82,
+    "word": "bill",
+    "meaning": "계산서, 지폐",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 83,
+    "word": "bird",
+    "meaning": "새",
+    "cafe": 1,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 84,
+    "word": "birth",
+    "meaning": "탄생",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 85,
+    "word": "biscuit",
+    "meaning": "비스킷",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 86,
+    "word": "black",
+    "meaning": "검은색",
+    "cafe": 5,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 87,
+    "word": "blood",
+    "meaning": "피",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 88,
+    "word": "blue",
+    "meaning": "파란색",
+    "cafe": 5,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 89,
+    "word": "board",
+    "meaning": "판, 칠판",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 90,
+    "word": "boat",
+    "meaning": "보트, 작은 배",
+    "cafe": 3,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 91,
+    "word": "body",
+    "meaning": "몸",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 92,
+    "word": "bone",
+    "meaning": "뼈",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 93,
+    "word": "book",
+    "meaning": "책",
+    "cafe": 2,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 94,
+    "word": "borrow",
+    "meaning": "빌리다",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 95,
+    "word": "both",
+    "meaning": "둘 다",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 96,
+    "word": "bottle",
+    "meaning": "병",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 97,
+    "word": "bottom",
+    "meaning": "맨 아래, 밑바닥",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 98,
+    "word": "box",
+    "meaning": "상자",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 99,
+    "word": "boy",
+    "meaning": "소년",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 100,
+    "word": "brave",
+    "meaning": "용감한",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 101,
+    "word": "bread",
+    "meaning": "빵",
+    "cafe": 0,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 102,
+    "word": "break",
+    "meaning": "깨뜨리다, 부수다",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 103,
+    "word": "breakfast",
+    "meaning": "아침 식사",
+    "cafe": 0,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 104,
+    "word": "bridge",
+    "meaning": "다리(건너는 것)",
+    "cafe": 3,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 105,
+    "word": "bright",
+    "meaning": "밝은",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 106,
+    "word": "bring",
+    "meaning": "가져오다",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 107,
+    "word": "brother",
+    "meaning": "형, 오빠, 남동생",
+    "cafe": 6,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 108,
+    "word": "brown",
+    "meaning": "갈색",
+    "cafe": 5,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 109,
+    "word": "brush",
+    "meaning": "솔, 붓",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 110,
+    "word": "build",
+    "meaning": "짓다",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 111,
+    "word": "burn",
+    "meaning": "타다, 태우다",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 112,
+    "word": "bus",
+    "meaning": "버스",
+    "cafe": 3,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 113,
+    "word": "business",
+    "meaning": "사업, 장사",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 114,
+    "word": "busy",
+    "meaning": "바쁜",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 115,
+    "word": "but",
+    "meaning": "그러나",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 116,
+    "word": "butter",
+    "meaning": "버터",
+    "cafe": 0,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 117,
+    "word": "button",
+    "meaning": "단추, 버튼",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 118,
+    "word": "buy",
+    "meaning": "사다",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 119,
+    "word": "by",
+    "meaning": "~에 의해, ~까지",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 120,
+    "word": "cake",
+    "meaning": "케이크",
+    "cafe": 0,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 121,
+    "word": "call",
+    "meaning": "부르다, 전화하다",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 122,
+    "word": "camera",
+    "meaning": "카메라",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 123,
+    "word": "camp",
+    "meaning": "야영, 캠프",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 124,
+    "word": "campaign",
+    "meaning": "캠페인",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 125,
+    "word": "can",
+    "meaning": "~할 수 있다, 깡통",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 126,
+    "word": "candy",
+    "meaning": "사탕",
+    "cafe": 0,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 127,
+    "word": "cap",
+    "meaning": "(챙 달린) 모자",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 128,
+    "word": "car",
+    "meaning": "자동차",
+    "cafe": 3,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 129,
+    "word": "card",
+    "meaning": "카드",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 130,
+    "word": "care",
+    "meaning": "돌보다, 돌봄",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 131,
+    "word": "carrot",
+    "meaning": "당근",
+    "cafe": 0,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 132,
+    "word": "carry",
+    "meaning": "나르다",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 133,
+    "word": "case",
+    "meaning": "경우, 사건",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 134,
+    "word": "cash",
+    "meaning": "현금",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 135,
+    "word": "cat",
+    "meaning": "고양이",
+    "cafe": 1,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 136,
+    "word": "catch",
+    "meaning": "잡다, 붙잡다",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 137,
+    "word": "center",
+    "meaning": "중심, 센터",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 138,
+    "word": "certain",
+    "meaning": "틀림없는, 어떤",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 139,
+    "word": "chair",
+    "meaning": "의자",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 140,
+    "word": "chance",
+    "meaning": "기회",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 141,
+    "word": "change",
+    "meaning": "바꾸다, 거스름돈",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 142,
+    "word": "cheap",
+    "meaning": "값싼",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 143,
+    "word": "check (cheque)",
+    "meaning": "확인하다, 검사하다",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 144,
+    "word": "cheese",
+    "meaning": "치즈",
+    "cafe": 0,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 145,
+    "word": "chicken",
+    "meaning": "닭, 닭고기",
+    "cafe": 0,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 146,
+    "word": "child",
+    "meaning": "어린이, 자식",
+    "cafe": 6,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 147,
+    "word": "chocolate",
+    "meaning": "초콜릿",
+    "cafe": 0,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 148,
+    "word": "choose",
+    "meaning": "고르다",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 149,
+    "word": "church",
+    "meaning": "교회",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 150,
+    "word": "circle",
+    "meaning": "원, 동그라미",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 151,
+    "word": "city",
+    "meaning": "도시",
+    "cafe": 3,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 152,
+    "word": "class",
+    "meaning": "학급, 반",
+    "cafe": 2,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 153,
+    "word": "clean",
+    "meaning": "깨끗한, 청소하다",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 154,
+    "word": "clear",
+    "meaning": "맑은, 분명한",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 155,
+    "word": "clever",
+    "meaning": "영리한",
+    "cafe": 2,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 156,
+    "word": "climb",
+    "meaning": "오르다",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 157,
+    "word": "clock",
+    "meaning": "시계(벽·탁상)",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 158,
+    "word": "close",
+    "meaning": "닫다, 가까운",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 159,
+    "word": "clothes",
+    "meaning": "옷",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 160,
+    "word": "cloud",
+    "meaning": "구름",
+    "cafe": 7,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 161,
+    "word": "club",
+    "meaning": "동아리, 클럽",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 162,
+    "word": "coat",
+    "meaning": "외투",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 163,
+    "word": "coffee",
+    "meaning": "커피",
+    "cafe": 0,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 164,
+    "word": "cold",
+    "meaning": "추운, 감기",
+    "cafe": 7,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 165,
+    "word": "collect",
+    "meaning": "모으다",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 166,
+    "word": "college",
+    "meaning": "대학",
+    "cafe": 2,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 167,
+    "word": "color (colour)",
+    "meaning": "색깔",
+    "cafe": 5,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 168,
+    "word": "come",
+    "meaning": "오다",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 169,
+    "word": "comic",
+    "meaning": "만화, 웃기는",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 170,
+    "word": "company",
+    "meaning": "회사",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 171,
+    "word": "compute",
+    "meaning": "계산하다",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 172,
+    "word": "condition",
+    "meaning": "상태, 조건",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 173,
+    "word": "congratulate",
+    "meaning": "축하하다",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 174,
+    "word": "control",
+    "meaning": "조절하다",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 175,
+    "word": "cook",
+    "meaning": "요리하다, 요리사",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 176,
+    "word": "cookie (cooky)",
+    "meaning": "쿠키",
+    "cafe": 0,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 177,
+    "word": "cool",
+    "meaning": "시원한, 멋진",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 178,
+    "word": "corner",
+    "meaning": "모퉁이",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 179,
+    "word": "cost",
+    "meaning": "비용, 값이 들다",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 180,
+    "word": "could",
+    "meaning": "~할 수 있었다",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 181,
+    "word": "country",
+    "meaning": "나라, 시골",
+    "cafe": 3,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 182,
+    "word": "couple",
+    "meaning": "한 쌍, 부부",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 183,
+    "word": "course",
+    "meaning": "과정, 강좌",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 184,
+    "word": "court",
+    "meaning": "경기장, 법정",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 185,
+    "word": "cousin",
+    "meaning": "사촌",
+    "cafe": 6,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 186,
+    "word": "cover",
+    "meaning": "덮다, 표지",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 187,
+    "word": "cow",
+    "meaning": "소, 젖소",
+    "cafe": 1,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 188,
+    "word": "crayon",
+    "meaning": "크레용",
+    "cafe": 2,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 189,
+    "word": "cream",
+    "meaning": "크림",
+    "cafe": 0,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 190,
+    "word": "cross",
+    "meaning": "건너다, 십자",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 191,
+    "word": "cry",
+    "meaning": "울다",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 192,
+    "word": "culture",
+    "meaning": "문화",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 193,
+    "word": "cup",
+    "meaning": "컵",
+    "cafe": 0,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 194,
+    "word": "curtain",
+    "meaning": "커튼",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 195,
+    "word": "customer",
+    "meaning": "손님",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 196,
+    "word": "cut",
+    "meaning": "자르다",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 197,
+    "word": "dance",
+    "meaning": "춤, 춤추다",
+    "cafe": 8,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 198,
+    "word": "danger",
+    "meaning": "위험",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 199,
+    "word": "dark",
+    "meaning": "어두운",
+    "cafe": 5,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 200,
+    "word": "date",
+    "meaning": "날짜",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 201,
+    "word": "daughter",
+    "meaning": "딸",
+    "cafe": 6,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 202,
+    "word": "day",
+    "meaning": "날, 낮",
+    "cafe": 4,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 203,
+    "word": "dead",
+    "meaning": "죽은",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 204,
+    "word": "death",
+    "meaning": "죽음",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 205,
+    "word": "decide",
+    "meaning": "결정하다",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 206,
+    "word": "deep",
+    "meaning": "깊은",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 207,
+    "word": "delicious",
+    "meaning": "맛있는",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 208,
+    "word": "design",
+    "meaning": "디자인, 설계하다",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 209,
+    "word": "desk",
+    "meaning": "책상",
+    "cafe": 2,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 210,
+    "word": "dialogue (dialog)",
+    "meaning": "대화",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 211,
+    "word": "die",
+    "meaning": "죽다",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 212,
+    "word": "difficult",
+    "meaning": "어려운",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 213,
+    "word": "dinner",
+    "meaning": "저녁 식사",
+    "cafe": 0,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 214,
+    "word": "discuss",
+    "meaning": "토론하다",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 215,
+    "word": "do",
+    "meaning": "하다",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 216,
+    "word": "doctor",
+    "meaning": "의사",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 217,
+    "word": "dog",
+    "meaning": "개",
+    "cafe": 1,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 218,
+    "word": "doll",
+    "meaning": "인형",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 219,
+    "word": "door",
+    "meaning": "문",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 220,
+    "word": "double",
+    "meaning": "두 배의",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 221,
+    "word": "doughnut",
+    "meaning": "도넛",
+    "cafe": 0,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 222,
+    "word": "down",
+    "meaning": "아래로",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 223,
+    "word": "draw",
+    "meaning": "그리다",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 224,
+    "word": "dream",
+    "meaning": "꿈, 꿈꾸다",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 225,
+    "word": "dress",
+    "meaning": "원피스, 드레스",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 226,
+    "word": "drink",
+    "meaning": "마시다",
+    "cafe": 0,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 227,
+    "word": "drive",
+    "meaning": "운전하다",
+    "cafe": 3,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 228,
+    "word": "drop",
+    "meaning": "떨어뜨리다",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 229,
+    "word": "drum",
+    "meaning": "북, 드럼",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 230,
+    "word": "dry",
+    "meaning": "마른, 말리다",
+    "cafe": 7,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 231,
+    "word": "duck",
+    "meaning": "오리",
+    "cafe": 1,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 232,
+    "word": "during",
+    "meaning": "~동안",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 233,
+    "word": "ear",
+    "meaning": "귀",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 234,
+    "word": "early",
+    "meaning": "일찍, 이른",
+    "cafe": 4,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 235,
+    "word": "earth",
+    "meaning": "지구, 흙",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 236,
+    "word": "east",
+    "meaning": "동쪽",
+    "cafe": 3,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 237,
+    "word": "eat",
+    "meaning": "먹다",
+    "cafe": 0,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 238,
+    "word": "egg",
+    "meaning": "달걀",
+    "cafe": 0,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 239,
+    "word": "eight",
+    "meaning": "8, 여덟",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 240,
+    "word": "elephant",
+    "meaning": "코끼리",
+    "cafe": 1,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 241,
+    "word": "eleven",
+    "meaning": "11, 열하나",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 242,
+    "word": "end",
+    "meaning": "끝, 끝나다",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 243,
+    "word": "energy",
+    "meaning": "에너지, 기운",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 244,
+    "word": "enough",
+    "meaning": "충분한",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 245,
+    "word": "enter",
+    "meaning": "들어가다",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 246,
+    "word": "evening",
+    "meaning": "저녁",
+    "cafe": 4,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 247,
+    "word": "every",
+    "meaning": "모든, ~마다",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 248,
+    "word": "example",
+    "meaning": "예, 보기",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 249,
+    "word": "exercise",
+    "meaning": "운동, 연습",
+    "cafe": 2,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 250,
+    "word": "eye",
+    "meaning": "눈(보는 것)",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 251,
+    "word": "face",
+    "meaning": "얼굴",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 252,
+    "word": "fact",
+    "meaning": "사실",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 253,
+    "word": "fail",
+    "meaning": "실패하다",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 254,
+    "word": "fall",
+    "meaning": "떨어지다, 가을",
+    "cafe": 7,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 255,
+    "word": "family",
+    "meaning": "가족",
+    "cafe": 6,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 256,
+    "word": "fan",
+    "meaning": "선풍기, 팬",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 257,
+    "word": "far",
+    "meaning": "먼, 멀리",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 258,
+    "word": "farm",
+    "meaning": "농장",
+    "cafe": 1,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 259,
+    "word": "fast",
+    "meaning": "빠른, 빨리",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 260,
+    "word": "fat",
+    "meaning": "뚱뚱한, 지방",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 261,
+    "word": "father",
+    "meaning": "아버지",
+    "cafe": 6,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 262,
+    "word": "favorite (favourite)",
+    "meaning": "가장 좋아하는",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 263,
+    "word": "feel",
+    "meaning": "느끼다",
+    "cafe": 5,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 264,
+    "word": "festival",
+    "meaning": "축제",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 265,
+    "word": "field",
+    "meaning": "들판, 분야",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 266,
+    "word": "fight",
+    "meaning": "싸우다",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 267,
+    "word": "file",
+    "meaning": "파일, 서류철",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 268,
+    "word": "fill",
+    "meaning": "채우다",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 269,
+    "word": "film",
+    "meaning": "필름, 촬영하다",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 270,
+    "word": "find",
+    "meaning": "찾다",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 271,
+    "word": "fine",
+    "meaning": "괜찮은, 건강한",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 272,
+    "word": "finger",
+    "meaning": "손가락",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 273,
+    "word": "finish",
+    "meaning": "끝내다",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 274,
+    "word": "fire",
+    "meaning": "불",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 275,
+    "word": "first",
+    "meaning": "첫 번째의",
+    "cafe": 4,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 276,
+    "word": "fish",
+    "meaning": "물고기",
+    "cafe": 1,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 277,
+    "word": "five",
+    "meaning": "5, 다섯",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 278,
+    "word": "fix",
+    "meaning": "고치다",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 279,
+    "word": "floor",
+    "meaning": "바닥, 층",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 280,
+    "word": "flower",
+    "meaning": "꽃",
+    "cafe": 1,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 281,
+    "word": "fly",
+    "meaning": "날다, 파리",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 282,
+    "word": "focus",
+    "meaning": "집중하다",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 283,
+    "word": "food",
+    "meaning": "음식",
+    "cafe": 0,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 284,
+    "word": "fool",
+    "meaning": "바보",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 285,
+    "word": "foot",
+    "meaning": "발",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 286,
+    "word": "football",
+    "meaning": "풋볼, 미식축구",
+    "cafe": 8,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 287,
+    "word": "for",
+    "meaning": "~을 위해",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 288,
+    "word": "forest",
+    "meaning": "숲",
+    "cafe": 1,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 289,
+    "word": "forget",
+    "meaning": "잊다",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 290,
+    "word": "fork",
+    "meaning": "포크",
+    "cafe": 0,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 291,
+    "word": "form",
+    "meaning": "모양, 형태",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 292,
+    "word": "four",
+    "meaning": "4, 넷",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 293,
+    "word": "fox",
+    "meaning": "여우",
+    "cafe": 1,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 294,
+    "word": "free",
+    "meaning": "자유로운, 무료의",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 295,
+    "word": "fresh",
+    "meaning": "신선한",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 296,
+    "word": "friend",
+    "meaning": "친구",
+    "cafe": 6,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 297,
+    "word": "from",
+    "meaning": "~로부터",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 298,
+    "word": "front",
+    "meaning": "앞",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 299,
+    "word": "fruit",
+    "meaning": "과일",
+    "cafe": 0,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 300,
+    "word": "full",
+    "meaning": "가득 찬, 배부른",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 301,
+    "word": "fun",
+    "meaning": "재미, 재미있는",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 302,
+    "word": "future",
+    "meaning": "미래",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 303,
+    "word": "game",
+    "meaning": "게임, 경기",
+    "cafe": 8,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 304,
+    "word": "garden",
+    "meaning": "정원",
+    "cafe": 1,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 305,
+    "word": "gas",
+    "meaning": "가스, 기체",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 306,
+    "word": "gentleman",
+    "meaning": "신사",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 307,
+    "word": "get",
+    "meaning": "얻다, 받다",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 308,
+    "word": "girl",
+    "meaning": "소녀",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 309,
+    "word": "give",
+    "meaning": "주다",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 310,
+    "word": "glad",
+    "meaning": "기쁜",
+    "cafe": 5,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 311,
+    "word": "glass",
+    "meaning": "유리, 유리잔",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 312,
+    "word": "go",
+    "meaning": "가다",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 313,
+    "word": "goal",
+    "meaning": "목표, 골",
+    "cafe": 8,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 314,
+    "word": "god",
+    "meaning": "신",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 315,
+    "word": "gold",
+    "meaning": "금",
+    "cafe": 5,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 316,
+    "word": "good",
+    "meaning": "좋은",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 317,
+    "word": "goodbye",
+    "meaning": "잘 가, 작별 인사",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 318,
+    "word": "grandfather",
+    "meaning": "할아버지",
+    "cafe": 6,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 319,
+    "word": "grape",
+    "meaning": "포도",
+    "cafe": 0,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 320,
+    "word": "grass",
+    "meaning": "풀, 잔디",
+    "cafe": 1,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 321,
+    "word": "gray (grey)",
+    "meaning": "회색",
+    "cafe": 5,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 322,
+    "word": "great",
+    "meaning": "대단한, 훌륭한",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 323,
+    "word": "green",
+    "meaning": "초록색",
+    "cafe": 5,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 324,
+    "word": "ground",
+    "meaning": "땅바닥, 운동장",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 325,
+    "word": "group",
+    "meaning": "무리, 모둠",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 326,
+    "word": "grow",
+    "meaning": "자라다, 기르다",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 327,
+    "word": "guess",
+    "meaning": "추측하다",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 328,
+    "word": "guitar",
+    "meaning": "기타(악기)",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 329,
+    "word": "gum",
+    "meaning": "껌",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 330,
+    "word": "guy",
+    "meaning": "녀석, 사내",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 331,
+    "word": "habit",
+    "meaning": "습관",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 332,
+    "word": "hair",
+    "meaning": "머리카락",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 333,
+    "word": "hamburger",
+    "meaning": "햄버거",
+    "cafe": 0,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 334,
+    "word": "hand",
+    "meaning": "손",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 335,
+    "word": "hang",
+    "meaning": "걸다, 매달다",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 336,
+    "word": "happy",
+    "meaning": "행복한",
+    "cafe": 5,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 337,
+    "word": "hard",
+    "meaning": "단단한, 힘든",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 338,
+    "word": "hat",
+    "meaning": "모자",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 339,
+    "word": "hate",
+    "meaning": "싫어하다",
+    "cafe": 5,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 340,
+    "word": "have",
+    "meaning": "가지다, 먹다",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 341,
+    "word": "he",
+    "meaning": "그(남자)",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 342,
+    "word": "head",
+    "meaning": "머리",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 343,
+    "word": "heart",
+    "meaning": "심장, 마음",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 344,
+    "word": "heat",
+    "meaning": "열, 데우다",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 345,
+    "word": "heavy",
+    "meaning": "무거운",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 346,
+    "word": "hello (hey, hi)",
+    "meaning": "안녕(인사)",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 347,
+    "word": "helmet",
+    "meaning": "헬멧",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 348,
+    "word": "help",
+    "meaning": "돕다",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 349,
+    "word": "here",
+    "meaning": "여기에",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 350,
+    "word": "hero",
+    "meaning": "영웅",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 351,
+    "word": "high",
+    "meaning": "높은",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 352,
+    "word": "hike",
+    "meaning": "하이킹, 도보 여행",
+    "cafe": 8,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 353,
+    "word": "hill",
+    "meaning": "언덕",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 354,
+    "word": "history",
+    "meaning": "역사",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 355,
+    "word": "hit",
+    "meaning": "치다, 때리다",
+    "cafe": 8,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 356,
+    "word": "hobby",
+    "meaning": "취미",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 357,
+    "word": "hold",
+    "meaning": "쥐다, 들고 있다",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 358,
+    "word": "holiday",
+    "meaning": "휴일, 방학",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 359,
+    "word": "home",
+    "meaning": "가정, 우리 집",
+    "cafe": 6,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 360,
+    "word": "homework",
+    "meaning": "숙제",
+    "cafe": 2,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 361,
+    "word": "honest",
+    "meaning": "정직한",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 362,
+    "word": "hope",
+    "meaning": "희망, 바라다",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 363,
+    "word": "horse",
+    "meaning": "말(동물)",
+    "cafe": 1,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 364,
+    "word": "hospital",
+    "meaning": "병원",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 365,
+    "word": "hot",
+    "meaning": "뜨거운, 더운",
+    "cafe": 7,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 366,
+    "word": "hour",
+    "meaning": "시간(60분)",
+    "cafe": 4,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 367,
+    "word": "house",
+    "meaning": "집, 주택",
+    "cafe": 6,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 368,
+    "word": "how",
+    "meaning": "어떻게",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 369,
+    "word": "however",
+    "meaning": "하지만, 그렇지만",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 370,
+    "word": "human",
+    "meaning": "인간",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 371,
+    "word": "hundred",
+    "meaning": "100, 백",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 372,
+    "word": "hunt",
+    "meaning": "사냥하다",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 373,
+    "word": "hurry",
+    "meaning": "서두르다",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 374,
+    "word": "husband",
+    "meaning": "남편",
+    "cafe": 6,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 375,
+    "word": "I",
+    "meaning": "나",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 376,
+    "word": "ice",
+    "meaning": "얼음",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 377,
+    "word": "idea",
+    "meaning": "생각, 아이디어",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 378,
+    "word": "if",
+    "meaning": "만약 ~라면",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 379,
+    "word": "image",
+    "meaning": "이미지, 모습",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 380,
+    "word": "in",
+    "meaning": "~안에",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 381,
+    "word": "inside",
+    "meaning": "~안쪽에",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 382,
+    "word": "internet",
+    "meaning": "인터넷",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 383,
+    "word": "into",
+    "meaning": "~안으로",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 384,
+    "word": "introduce",
+    "meaning": "소개하다",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 385,
+    "word": "invite",
+    "meaning": "초대하다",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 386,
+    "word": "issue",
+    "meaning": "쟁점, 발행하다",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 387,
+    "word": "it",
+    "meaning": "그것",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 388,
+    "word": "jacket",
+    "meaning": "재킷, 웃옷",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 389,
+    "word": "jam",
+    "meaning": "잼",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 390,
+    "word": "job",
+    "meaning": "직업, 일자리",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 391,
+    "word": "join",
+    "meaning": "함께하다, 가입하다",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 392,
+    "word": "juice",
+    "meaning": "주스",
+    "cafe": 0,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 393,
+    "word": "jump",
+    "meaning": "뛰다, 점프하다",
+    "cafe": 8,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 394,
+    "word": "just",
+    "meaning": "단지, 방금",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 395,
+    "word": "keep",
+    "meaning": "지키다, 계속하다",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 396,
+    "word": "key",
+    "meaning": "열쇠",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 397,
+    "word": "kick",
+    "meaning": "차다",
+    "cafe": 8,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 398,
+    "word": "kid",
+    "meaning": "아이, 꼬마",
+    "cafe": 6,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 399,
+    "word": "kill",
+    "meaning": "죽이다",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 400,
+    "word": "kind",
+    "meaning": "친절한, 종류",
+    "cafe": 5,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 401,
+    "word": "king",
+    "meaning": "왕",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 402,
+    "word": "kiss",
+    "meaning": "입맞춤",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 403,
+    "word": "kitchen",
+    "meaning": "부엌",
+    "cafe": 0,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 404,
+    "word": "knife",
+    "meaning": "칼",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 405,
+    "word": "know",
+    "meaning": "알다",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 406,
+    "word": "lady",
+    "meaning": "숙녀",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 407,
+    "word": "lake",
+    "meaning": "호수",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 408,
+    "word": "land",
+    "meaning": "육지, 착륙하다",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 409,
+    "word": "large",
+    "meaning": "커다란, 넓은",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 410,
+    "word": "laser",
+    "meaning": "레이저",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 411,
+    "word": "last",
+    "meaning": "마지막의, 지난",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 412,
+    "word": "late",
+    "meaning": "늦은, 늦게",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 413,
+    "word": "lazy",
+    "meaning": "게으른",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 414,
+    "word": "learn",
+    "meaning": "배우다",
+    "cafe": 2,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 415,
+    "word": "left",
+    "meaning": "왼쪽",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 416,
+    "word": "leg",
+    "meaning": "다리(몸)",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 417,
+    "word": "lesson",
+    "meaning": "수업, 교훈",
+    "cafe": 2,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 418,
+    "word": "letter",
+    "meaning": "편지, 글자",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 419,
+    "word": "library",
+    "meaning": "도서관",
+    "cafe": 2,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 420,
+    "word": "lie",
+    "meaning": "거짓말, 눕다",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 421,
+    "word": "life",
+    "meaning": "삶, 생명",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 422,
+    "word": "light",
+    "meaning": "빛, 가벼운",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 423,
+    "word": "like",
+    "meaning": "좋아하다, ~같은",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 424,
+    "word": "line",
+    "meaning": "선, 줄",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 425,
+    "word": "lion",
+    "meaning": "사자",
+    "cafe": 1,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 426,
+    "word": "lip",
+    "meaning": "입술",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 427,
+    "word": "listen",
+    "meaning": "듣다",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 428,
+    "word": "little",
+    "meaning": "조금, 작은",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 429,
+    "word": "live",
+    "meaning": "살다",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 430,
+    "word": "long",
+    "meaning": "긴",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 431,
+    "word": "look",
+    "meaning": "쳐다보다",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 432,
+    "word": "love",
+    "meaning": "사랑, 사랑하다",
+    "cafe": 5,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 433,
+    "word": "low",
+    "meaning": "낮은",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 434,
+    "word": "luck",
+    "meaning": "행운",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 435,
+    "word": "lunch",
+    "meaning": "점심 식사",
+    "cafe": 0,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 436,
+    "word": "mad",
+    "meaning": "화난, 미친",
+    "cafe": 5,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 437,
+    "word": "mail",
+    "meaning": "우편",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 438,
+    "word": "make",
+    "meaning": "만들다",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 439,
+    "word": "man",
+    "meaning": "남자",
+    "cafe": 6,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 440,
+    "word": "many",
+    "meaning": "많은, 여러",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 441,
+    "word": "map",
+    "meaning": "지도",
+    "cafe": 3,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 442,
+    "word": "marathon",
+    "meaning": "마라톤",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 443,
+    "word": "market",
+    "meaning": "시장",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 444,
+    "word": "marry",
+    "meaning": "결혼하다",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 445,
+    "word": "mathematics (maths, math)",
+    "meaning": "수학",
+    "cafe": 2,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 446,
+    "word": "may",
+    "meaning": "~해도 된다",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 447,
+    "word": "meat",
+    "meaning": "고기",
+    "cafe": 0,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 448,
+    "word": "medal",
+    "meaning": "메달",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 449,
+    "word": "meet",
+    "meaning": "만나다",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 450,
+    "word": "member",
+    "meaning": "회원, 구성원",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 451,
+    "word": "memory",
+    "meaning": "기억",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 452,
+    "word": "middle",
+    "meaning": "가운데",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 453,
+    "word": "might",
+    "meaning": "~일지도 모른다",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 454,
+    "word": "milk",
+    "meaning": "우유",
+    "cafe": 0,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 455,
+    "word": "mind",
+    "meaning": "정신, 신경 쓰다",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 456,
+    "word": "miss",
+    "meaning": "놓치다, 그리워하다",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 457,
+    "word": "model",
+    "meaning": "모형, 모델",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 458,
+    "word": "money",
+    "meaning": "돈",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 459,
+    "word": "monkey",
+    "meaning": "원숭이",
+    "cafe": 1,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 460,
+    "word": "month",
+    "meaning": "달, 월",
+    "cafe": 4,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 461,
+    "word": "moon",
+    "meaning": "달(하늘)",
+    "cafe": 1,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 462,
+    "word": "morning",
+    "meaning": "아침",
+    "cafe": 4,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 463,
+    "word": "mother",
+    "meaning": "어머니",
+    "cafe": 6,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 464,
+    "word": "mountain",
+    "meaning": "산",
+    "cafe": 1,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 465,
+    "word": "mouse",
+    "meaning": "쥐",
+    "cafe": 1,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 466,
+    "word": "mouth",
+    "meaning": "입",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 467,
+    "word": "move",
+    "meaning": "움직이다, 이사하다",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 468,
+    "word": "movie",
+    "meaning": "영화",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 469,
+    "word": "much",
+    "meaning": "많은 양의, 많이",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 470,
+    "word": "music",
+    "meaning": "음악",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 471,
+    "word": "must",
+    "meaning": "~해야 한다",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 472,
+    "word": "name",
+    "meaning": "이름",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 473,
+    "word": "nation",
+    "meaning": "국가",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 474,
+    "word": "nature",
+    "meaning": "자연",
+    "cafe": 1,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 475,
+    "word": "near",
+    "meaning": "가까운, ~근처에",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 476,
+    "word": "neck",
+    "meaning": "목",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 477,
+    "word": "need",
+    "meaning": "필요하다",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 478,
+    "word": "never",
+    "meaning": "절대 ~않다",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 479,
+    "word": "new",
+    "meaning": "새로운",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 480,
+    "word": "news",
+    "meaning": "뉴스, 소식",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 481,
+    "word": "newspaper",
+    "meaning": "신문",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 482,
+    "word": "next",
+    "meaning": "다음의",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 483,
+    "word": "nice",
+    "meaning": "기분 좋은, 친절한",
+    "cafe": 5,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 484,
+    "word": "night",
+    "meaning": "밤",
+    "cafe": 4,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 485,
+    "word": "nine",
+    "meaning": "9, 아홉",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 486,
+    "word": "no (nope, nay)",
+    "meaning": "아니(요)",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 487,
+    "word": "north",
+    "meaning": "북쪽",
+    "cafe": 3,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 488,
+    "word": "nose",
+    "meaning": "코",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 489,
+    "word": "not",
+    "meaning": "~이 아니다, ~않다",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 490,
+    "word": "note",
+    "meaning": "메모, 쪽지",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 491,
+    "word": "notebook",
+    "meaning": "공책",
+    "cafe": 2,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 492,
+    "word": "nothing",
+    "meaning": "아무것도 ~않다",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 493,
+    "word": "now",
+    "meaning": "지금",
+    "cafe": 4,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 494,
+    "word": "number",
+    "meaning": "숫자, 번호",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 495,
+    "word": "nurse",
+    "meaning": "간호사",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 496,
+    "word": "of",
+    "meaning": "~의",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 497,
+    "word": "off",
+    "meaning": "꺼진, 떨어진",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 498,
+    "word": "office",
+    "meaning": "사무실",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 499,
+    "word": "often",
+    "meaning": "자주",
+    "cafe": 4,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 500,
+    "word": "oil",
+    "meaning": "기름",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 501,
+    "word": "okay (okey, OK)",
+    "meaning": "좋아, 알았어",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 502,
+    "word": "old",
+    "meaning": "늙은, 오래된",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 503,
+    "word": "on",
+    "meaning": "~위에, 켜진",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 504,
+    "word": "one",
+    "meaning": "1, 하나",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 505,
+    "word": "only",
+    "meaning": "오직, 유일한",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 506,
+    "word": "open",
+    "meaning": "열다, 열린",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 507,
+    "word": "or",
+    "meaning": "또는",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 508,
+    "word": "orange",
+    "meaning": "오렌지, 주황색",
+    "cafe": 0,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 509,
+    "word": "out",
+    "meaning": "밖으로",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 510,
+    "word": "over",
+    "meaning": "~너머, 끝난",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 511,
+    "word": "page",
+    "meaning": "쪽, 페이지",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 512,
+    "word": "paint",
+    "meaning": "칠하다, 물감",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 513,
+    "word": "pants",
+    "meaning": "바지",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 514,
+    "word": "paper",
+    "meaning": "종이",
+    "cafe": 2,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 515,
+    "word": "parent",
+    "meaning": "부모",
+    "cafe": 6,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 516,
+    "word": "park",
+    "meaning": "공원, 주차하다",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 517,
+    "word": "part",
+    "meaning": "부분",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 518,
+    "word": "partner",
+    "meaning": "짝, 동반자",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 519,
+    "word": "party",
+    "meaning": "파티",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 520,
+    "word": "pass",
+    "meaning": "지나가다, 건네주다",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 521,
+    "word": "pay",
+    "meaning": "지불하다",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 522,
+    "word": "pen",
+    "meaning": "펜",
+    "cafe": 2,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 523,
+    "word": "pencil",
+    "meaning": "연필",
+    "cafe": 2,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 524,
+    "word": "people",
+    "meaning": "사람들",
+    "cafe": 6,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 525,
+    "word": "piano",
+    "meaning": "피아노",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 526,
+    "word": "pick",
+    "meaning": "집다, 따다",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 527,
+    "word": "picture",
+    "meaning": "그림, 사진",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 528,
+    "word": "pig",
+    "meaning": "돼지",
+    "cafe": 1,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 529,
+    "word": "pilot",
+    "meaning": "조종사",
+    "cafe": 3,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 530,
+    "word": "pink",
+    "meaning": "분홍색",
+    "cafe": 5,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 531,
+    "word": "pizza",
+    "meaning": "피자",
+    "cafe": 0,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 532,
+    "word": "place",
+    "meaning": "장소",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 533,
+    "word": "plan",
+    "meaning": "계획",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 534,
+    "word": "plastic",
+    "meaning": "플라스틱",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 535,
+    "word": "play",
+    "meaning": "놀다, 경기하다",
+    "cafe": 8,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 536,
+    "word": "please",
+    "meaning": "부디, 제발",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 537,
+    "word": "point",
+    "meaning": "점, 가리키다",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 538,
+    "word": "police",
+    "meaning": "경찰",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 539,
+    "word": "poor",
+    "meaning": "가난한, 불쌍한",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 540,
+    "word": "potato",
+    "meaning": "감자",
+    "cafe": 0,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 541,
+    "word": "power",
+    "meaning": "힘",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 542,
+    "word": "present",
+    "meaning": "선물, 현재",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 543,
+    "word": "pretty",
+    "meaning": "예쁜",
+    "cafe": 5,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 544,
+    "word": "prince",
+    "meaning": "왕자",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 545,
+    "word": "print",
+    "meaning": "인쇄하다",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 546,
+    "word": "problem",
+    "meaning": "문제",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 547,
+    "word": "program (programme)",
+    "meaning": "프로그램",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 548,
+    "word": "project",
+    "meaning": "과제, 프로젝트",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 549,
+    "word": "puppy",
+    "meaning": "강아지",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 550,
+    "word": "push",
+    "meaning": "밀다",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 551,
+    "word": "put",
+    "meaning": "놓다, 두다",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 552,
+    "word": "queen",
+    "meaning": "여왕",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 553,
+    "word": "question",
+    "meaning": "질문",
+    "cafe": 2,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 554,
+    "word": "quick",
+    "meaning": "재빠른, 신속한",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 555,
+    "word": "quiet",
+    "meaning": "조용한",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 556,
+    "word": "quiz",
+    "meaning": "퀴즈",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 557,
+    "word": "rabbit",
+    "meaning": "토끼",
+    "cafe": 1,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 558,
+    "word": "race",
+    "meaning": "경주",
+    "cafe": 8,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 559,
+    "word": "radio",
+    "meaning": "라디오",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 560,
+    "word": "rain",
+    "meaning": "비, 비가 오다",
+    "cafe": 7,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 561,
+    "word": "read",
+    "meaning": "읽다",
+    "cafe": 2,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 562,
+    "word": "ready",
+    "meaning": "준비된",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 563,
+    "word": "recreation",
+    "meaning": "놀이, 오락",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 564,
+    "word": "red",
+    "meaning": "빨간색",
+    "cafe": 5,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 565,
+    "word": "remember",
+    "meaning": "기억하다",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 566,
+    "word": "restaurant",
+    "meaning": "식당",
+    "cafe": 0,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 567,
+    "word": "restroom",
+    "meaning": "화장실",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 568,
+    "word": "return",
+    "meaning": "돌아오다, 돌려주다",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 569,
+    "word": "ribbon",
+    "meaning": "리본",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 570,
+    "word": "rich",
+    "meaning": "부유한",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 571,
+    "word": "right",
+    "meaning": "오른쪽, 옳은",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 572,
+    "word": "ring",
+    "meaning": "반지, 울리다",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 573,
+    "word": "river",
+    "meaning": "강",
+    "cafe": 1,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 574,
+    "word": "road",
+    "meaning": "도로, 길",
+    "cafe": 3,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 575,
+    "word": "robot",
+    "meaning": "로봇",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 576,
+    "word": "rock",
+    "meaning": "바위",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 577,
+    "word": "room",
+    "meaning": "방",
+    "cafe": 6,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 578,
+    "word": "rose",
+    "meaning": "장미",
+    "cafe": 1,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 579,
+    "word": "run",
+    "meaning": "달리다",
+    "cafe": 8,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 580,
+    "word": "sad",
+    "meaning": "슬픈",
+    "cafe": 5,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 581,
+    "word": "safe",
+    "meaning": "안전한",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 582,
+    "word": "salad",
+    "meaning": "샐러드",
+    "cafe": 0,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 583,
+    "word": "sale",
+    "meaning": "판매, 할인",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 584,
+    "word": "salt",
+    "meaning": "소금",
+    "cafe": 0,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 585,
+    "word": "same",
+    "meaning": "같은",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 586,
+    "word": "sand",
+    "meaning": "모래",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 587,
+    "word": "sandwich",
+    "meaning": "샌드위치",
+    "cafe": 0,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 588,
+    "word": "save",
+    "meaning": "구하다, 저축하다",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 589,
+    "word": "say",
+    "meaning": "말하다",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 590,
+    "word": "school",
+    "meaning": "학교",
+    "cafe": 2,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 591,
+    "word": "science",
+    "meaning": "과학",
+    "cafe": 2,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 592,
+    "word": "scissors",
+    "meaning": "가위",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 593,
+    "word": "score",
+    "meaning": "점수",
+    "cafe": 2,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 594,
+    "word": "sea",
+    "meaning": "바다",
+    "cafe": 1,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 595,
+    "word": "season",
+    "meaning": "계절",
+    "cafe": 4,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 596,
+    "word": "second",
+    "meaning": "두 번째의, 초",
+    "cafe": 4,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 597,
+    "word": "see",
+    "meaning": "보다, 알다",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 598,
+    "word": "sell",
+    "meaning": "팔다",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 599,
+    "word": "send",
+    "meaning": "보내다",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 600,
+    "word": "service",
+    "meaning": "서비스, 봉사",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 601,
+    "word": "set",
+    "meaning": "설정하다, 한 벌",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 602,
+    "word": "seven",
+    "meaning": "7, 일곱",
+    "cafe": 4,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 603,
+    "word": "she",
+    "meaning": "그녀",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 604,
+    "word": "ship",
+    "meaning": "배(큰 배)",
+    "cafe": 3,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 605,
+    "word": "shirt",
+    "meaning": "셔츠",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 606,
+    "word": "shoe",
+    "meaning": "신발",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 607,
+    "word": "shop",
+    "meaning": "가게, 쇼핑하다",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 608,
+    "word": "short",
+    "meaning": "짧은, 키가 작은",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 609,
+    "word": "should",
+    "meaning": "~하는 게 좋다",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 610,
+    "word": "show",
+    "meaning": "보여 주다, 쇼",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 611,
+    "word": "shy",
+    "meaning": "수줍은",
+    "cafe": 5,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 612,
+    "word": "sick",
+    "meaning": "아픈",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 613,
+    "word": "side",
+    "meaning": "옆, 쪽",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 614,
+    "word": "sing",
+    "meaning": "노래하다",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 615,
+    "word": "sister",
+    "meaning": "언니, 누나, 여동생",
+    "cafe": 6,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 616,
+    "word": "sit",
+    "meaning": "앉다",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 617,
+    "word": "six",
+    "meaning": "6, 여섯",
+    "cafe": 4,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 618,
+    "word": "size",
+    "meaning": "크기",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 619,
+    "word": "skate",
+    "meaning": "스케이트(를 타다)",
+    "cafe": 8,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 620,
+    "word": "ski",
+    "meaning": "스키(를 타다)",
+    "cafe": 8,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 621,
+    "word": "skin",
+    "meaning": "피부",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 622,
+    "word": "skirt",
+    "meaning": "치마",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 623,
+    "word": "sky",
+    "meaning": "하늘",
+    "cafe": 1,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 624,
+    "word": "sleep",
+    "meaning": "자다",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 625,
+    "word": "slow",
+    "meaning": "느린",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 626,
+    "word": "small",
+    "meaning": "작은",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 627,
+    "word": "smell",
+    "meaning": "냄새, 냄새 맡다",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 628,
+    "word": "smile",
+    "meaning": "미소, 웃다",
+    "cafe": 5,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 629,
+    "word": "snow",
+    "meaning": "눈(하늘)",
+    "cafe": 1,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 630,
+    "word": "so",
+    "meaning": "그래서, 그렇게",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 631,
+    "word": "soccer",
+    "meaning": "축구",
+    "cafe": 8,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 632,
+    "word": "sock",
+    "meaning": "양말",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 633,
+    "word": "soft",
+    "meaning": "부드러운",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 634,
+    "word": "software",
+    "meaning": "소프트웨어",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 635,
+    "word": "some",
+    "meaning": "약간의, 몇몇",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 636,
+    "word": "son",
+    "meaning": "아들",
+    "cafe": 6,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 637,
+    "word": "song",
+    "meaning": "노래",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 638,
+    "word": "sorry",
+    "meaning": "미안한",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 639,
+    "word": "sound",
+    "meaning": "소리",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 640,
+    "word": "soup",
+    "meaning": "수프, 국",
+    "cafe": 0,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 641,
+    "word": "south",
+    "meaning": "남쪽",
+    "cafe": 3,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 642,
+    "word": "space",
+    "meaning": "우주, 공간",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 643,
+    "word": "spaghetti",
+    "meaning": "스파게티",
+    "cafe": 0,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 644,
+    "word": "speak",
+    "meaning": "(언어를) 말하다",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 645,
+    "word": "speed",
+    "meaning": "속도",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 646,
+    "word": "spoon",
+    "meaning": "숟가락",
+    "cafe": 0,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 647,
+    "word": "sport",
+    "meaning": "스포츠, 체육",
+    "cafe": 8,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 648,
+    "word": "spring",
+    "meaning": "봄",
+    "cafe": 7,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 649,
+    "word": "staff",
+    "meaning": "직원",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 650,
+    "word": "stand",
+    "meaning": "서다",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 651,
+    "word": "star",
+    "meaning": "별",
+    "cafe": 1,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 652,
+    "word": "start",
+    "meaning": "출발하다, 시작되다",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 653,
+    "word": "stay",
+    "meaning": "머무르다",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 654,
+    "word": "steak",
+    "meaning": "스테이크",
+    "cafe": 0,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 655,
+    "word": "stone",
+    "meaning": "돌",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 656,
+    "word": "stop",
+    "meaning": "멈추다",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 657,
+    "word": "store",
+    "meaning": "상점, 저장하다",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 658,
+    "word": "story",
+    "meaning": "이야기",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 659,
+    "word": "street",
+    "meaning": "거리",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 660,
+    "word": "strong",
+    "meaning": "강한",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 661,
+    "word": "study",
+    "meaning": "공부하다",
+    "cafe": 2,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 662,
+    "word": "style",
+    "meaning": "스타일, 방식",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 663,
+    "word": "subway",
+    "meaning": "지하철",
+    "cafe": 3,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 664,
+    "word": "sugar",
+    "meaning": "설탕",
+    "cafe": 0,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 665,
+    "word": "summer",
+    "meaning": "여름",
+    "cafe": 7,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 666,
+    "word": "sun",
+    "meaning": "해, 태양",
+    "cafe": 1,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 667,
+    "word": "sure",
+    "meaning": "확실한",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 668,
+    "word": "swim",
+    "meaning": "수영하다",
+    "cafe": 8,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 669,
+    "word": "table",
+    "meaning": "탁자",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 670,
+    "word": "tail",
+    "meaning": "꼬리",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 671,
+    "word": "take",
+    "meaning": "가져가다, 타다",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 672,
+    "word": "talk",
+    "meaning": "이야기하다",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 673,
+    "word": "tall",
+    "meaning": "키가 큰",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 674,
+    "word": "tape",
+    "meaning": "테이프",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 675,
+    "word": "taste",
+    "meaning": "맛, 맛보다",
+    "cafe": 0,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 676,
+    "word": "taxi",
+    "meaning": "택시",
+    "cafe": 3,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 677,
+    "word": "teach",
+    "meaning": "가르치다",
+    "cafe": 2,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 678,
+    "word": "team",
+    "meaning": "팀",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 679,
+    "word": "telephone (phone)",
+    "meaning": "전화",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 680,
+    "word": "television",
+    "meaning": "텔레비전",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 681,
+    "word": "tell",
+    "meaning": "말해 주다, 알려 주다",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 682,
+    "word": "ten",
+    "meaning": "10, 열",
+    "cafe": 4,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 683,
+    "word": "tennis",
+    "meaning": "테니스",
+    "cafe": 8,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 684,
+    "word": "tent",
+    "meaning": "텐트",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 685,
+    "word": "test",
+    "meaning": "시험",
+    "cafe": 2,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 686,
+    "word": "textbook",
+    "meaning": "교과서",
+    "cafe": 2,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 687,
+    "word": "than",
+    "meaning": "~보다",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 688,
+    "word": "thank",
+    "meaning": "감사하다",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 689,
+    "word": "that",
+    "meaning": "저것, 저",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 690,
+    "word": "the",
+    "meaning": "그",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 691,
+    "word": "there",
+    "meaning": "거기에",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 692,
+    "word": "they",
+    "meaning": "그들",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 693,
+    "word": "thing",
+    "meaning": "것, 물건",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 694,
+    "word": "think",
+    "meaning": "생각하다",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 695,
+    "word": "third",
+    "meaning": "세 번째의",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 696,
+    "word": "thirst",
+    "meaning": "목마름",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 697,
+    "word": "thirteen",
+    "meaning": "13, 열셋",
+    "cafe": 4,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 698,
+    "word": "thirty",
+    "meaning": "30, 서른",
+    "cafe": 4,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 699,
+    "word": "this",
+    "meaning": "이것",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 700,
+    "word": "three",
+    "meaning": "3, 셋",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 701,
+    "word": "ticket",
+    "meaning": "표, 입장권",
+    "cafe": 3,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 702,
+    "word": "tiger",
+    "meaning": "호랑이",
+    "cafe": 1,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 703,
+    "word": "time",
+    "meaning": "시간, 때",
+    "cafe": 4,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 704,
+    "word": "tire",
+    "meaning": "피곤하게 하다, 타이어",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 705,
+    "word": "to",
+    "meaning": "~로, ~에게",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 706,
+    "word": "today",
+    "meaning": "오늘",
+    "cafe": 4,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 707,
+    "word": "together",
+    "meaning": "함께",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 708,
+    "word": "tomato",
+    "meaning": "토마토",
+    "cafe": 0,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 709,
+    "word": "tomorrow",
+    "meaning": "내일",
+    "cafe": 4,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 710,
+    "word": "tonight",
+    "meaning": "오늘 밤",
+    "cafe": 4,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 711,
+    "word": "too",
+    "meaning": "너무, ~도",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 712,
+    "word": "tooth",
+    "meaning": "이, 치아",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 713,
+    "word": "top",
+    "meaning": "꼭대기",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 714,
+    "word": "touch",
+    "meaning": "만지다",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 715,
+    "word": "town",
+    "meaning": "마을",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 716,
+    "word": "toy",
+    "meaning": "장난감",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 717,
+    "word": "track",
+    "meaning": "경주로, 선로",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 718,
+    "word": "train",
+    "meaning": "기차",
+    "cafe": 3,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 719,
+    "word": "travel",
+    "meaning": "여행하다",
+    "cafe": 3,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 720,
+    "word": "tree",
+    "meaning": "나무",
+    "cafe": 1,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 721,
+    "word": "trip",
+    "meaning": "여행",
+    "cafe": 3,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 722,
+    "word": "truck",
+    "meaning": "트럭",
+    "cafe": 3,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 723,
+    "word": "true",
+    "meaning": "사실인, 진짜의",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 724,
+    "word": "try",
+    "meaning": "노력하다, 해 보다",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 725,
+    "word": "turn",
+    "meaning": "돌다, 차례",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 726,
+    "word": "twelve",
+    "meaning": "12, 열둘",
+    "cafe": 4,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 727,
+    "word": "twenty",
+    "meaning": "20, 스물",
+    "cafe": 4,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 728,
+    "word": "twenty-first",
+    "meaning": "스물한 번째의",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 729,
+    "word": "twenty-second",
+    "meaning": "스물두 번째의",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 730,
+    "word": "twenty-third",
+    "meaning": "스물세 번째의",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 731,
+    "word": "twice",
+    "meaning": "두 번",
+    "cafe": 4,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 732,
+    "word": "two",
+    "meaning": "2, 둘",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 733,
+    "word": "type",
+    "meaning": "유형, 타자 치다",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 734,
+    "word": "ugly",
+    "meaning": "못생긴",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 735,
+    "word": "umbrella",
+    "meaning": "우산",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 736,
+    "word": "uncle",
+    "meaning": "삼촌",
+    "cafe": 6,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 737,
+    "word": "under",
+    "meaning": "~밑에",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 738,
+    "word": "understand",
+    "meaning": "이해하다",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 739,
+    "word": "up",
+    "meaning": "위로",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 740,
+    "word": "use",
+    "meaning": "사용하다",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 741,
+    "word": "vegetable",
+    "meaning": "채소",
+    "cafe": 0,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 742,
+    "word": "very",
+    "meaning": "매우",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 743,
+    "word": "video",
+    "meaning": "비디오, 영상",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 744,
+    "word": "violin",
+    "meaning": "바이올린",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 745,
+    "word": "visit",
+    "meaning": "방문하다",
+    "cafe": 3,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 746,
+    "word": "voice",
+    "meaning": "목소리",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 747,
+    "word": "wait",
+    "meaning": "기다리다",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 748,
+    "word": "wake",
+    "meaning": "잠에서 깨다, 깨우다",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 749,
+    "word": "walk",
+    "meaning": "걷다",
+    "cafe": 8,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 750,
+    "word": "wall",
+    "meaning": "벽",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 751,
+    "word": "want",
+    "meaning": "원하다",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 752,
+    "word": "war",
+    "meaning": "전쟁",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 753,
+    "word": "warm",
+    "meaning": "따뜻한",
+    "cafe": 7,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 754,
+    "word": "wash",
+    "meaning": "씻다",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 755,
+    "word": "watch",
+    "meaning": "지켜보다, 손목시계",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 756,
+    "word": "water",
+    "meaning": "물",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 757,
+    "word": "watermelon",
+    "meaning": "수박",
+    "cafe": 0,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 758,
+    "word": "way",
+    "meaning": "방법, 길",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 759,
+    "word": "we",
+    "meaning": "우리",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 760,
+    "word": "wear",
+    "meaning": "입다",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 761,
+    "word": "weather",
+    "meaning": "날씨",
+    "cafe": 1,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 762,
+    "word": "website",
+    "meaning": "웹사이트",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 763,
+    "word": "wedding",
+    "meaning": "결혼식",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 764,
+    "word": "week",
+    "meaning": "주, 일주일",
+    "cafe": 4,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 765,
+    "word": "weekend",
+    "meaning": "주말",
+    "cafe": 4,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 766,
+    "word": "weight",
+    "meaning": "무게, 몸무게",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 767,
+    "word": "welcome",
+    "meaning": "환영하다",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 768,
+    "word": "well",
+    "meaning": "잘, 건강한",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 769,
+    "word": "west",
+    "meaning": "서쪽",
+    "cafe": 3,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 770,
+    "word": "wet",
+    "meaning": "젖은",
+    "cafe": 7,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 771,
+    "word": "what",
+    "meaning": "무엇",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 772,
+    "word": "when",
+    "meaning": "언제",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 773,
+    "word": "where",
+    "meaning": "어디에",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 774,
+    "word": "white",
+    "meaning": "흰색",
+    "cafe": 5,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 775,
+    "word": "who",
+    "meaning": "누구",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 776,
+    "word": "why",
+    "meaning": "왜",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 777,
+    "word": "wife",
+    "meaning": "아내",
+    "cafe": 6,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 778,
+    "word": "will",
+    "meaning": "~할 것이다",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 779,
+    "word": "win",
+    "meaning": "이기다",
+    "cafe": 8,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 780,
+    "word": "wind",
+    "meaning": "바람",
+    "cafe": 1,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 781,
+    "word": "window",
+    "meaning": "창문",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 782,
+    "word": "wine",
+    "meaning": "와인, 포도주",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 783,
+    "word": "winter",
+    "meaning": "겨울",
+    "cafe": 7,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 784,
+    "word": "wish",
+    "meaning": "소원, 빌다",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 785,
+    "word": "with",
+    "meaning": "~와 함께",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 786,
+    "word": "woman",
+    "meaning": "여자",
+    "cafe": 6,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 787,
+    "word": "wood",
+    "meaning": "목재, 나무(재료)",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 788,
+    "word": "word",
+    "meaning": "낱말, 단어",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 789,
+    "word": "work",
+    "meaning": "일하다, 일",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 790,
+    "word": "world",
+    "meaning": "세계",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 791,
+    "word": "worry",
+    "meaning": "걱정하다",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 792,
+    "word": "write",
+    "meaning": "쓰다",
+    "cafe": 2,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 793,
+    "word": "wrong",
+    "meaning": "틀린, 잘못된",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 794,
+    "word": "year",
+    "meaning": "년, 한 해",
+    "cafe": 4,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 795,
+    "word": "yellow",
+    "meaning": "노란색",
+    "cafe": 5,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 796,
+    "word": "yes (yeah, yep)",
+    "meaning": "네, 응",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 797,
+    "word": "yesterday",
+    "meaning": "어제",
+    "cafe": 4,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 798,
+    "word": "you",
+    "meaning": "너, 당신",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 799,
+    "word": "young",
+    "meaning": "젊은, 어린",
+    "cafe": 9,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  },
+  {
+    "id": 800,
+    "word": "zoo",
+    "meaning": "동물원",
+    "cafe": 1,
+    "source": "퍼니잉글리시 초등 필수 영단어 800"
+  }
+]

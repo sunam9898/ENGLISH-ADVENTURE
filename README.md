@@ -1,21 +1,12 @@
-# SPEAKY WORLD · 피키의 워드빌리지
+# SPEAKY WORLD — ENGLISH-ADVENTURE 배포 수정본
 
-GitHub Pages에서 동작하는 정적 HTML 웹앱입니다.
+이 ZIP은 **기존 홈/1~12단원 말하기 + 피키 레스토랑 + 워드빌리지 800단어** 구조입니다.
 
-## 실행
-1. ZIP을 풀어 모든 파일(`index.html`, `cafe.html`, `theme.css`, `words.js`, `items.js`, `assets/`)을 같은 폴더 구조로 업로드하세요.
-2. GitHub 저장소 Settings → Pages → Deploy from a branch → main / (root).
-3. 공개된 GitHub Pages 주소에서 실행하세요.
-
-## 사용법
-- 마을 지도에서 키보드 방향키/WASD 또는 모바일 방향 패드로 피키를 움직입니다.
-- 카페 근처에 가면 '카페 방문하기'가 나타납니다.
-- 카페 건물을 클릭하면 피키가 건물 앞으로 이동합니다(바로 입장하지는 않습니다).
-- 카페에서 신규 단어를 하루 5~10개 학습할 수 있습니다. 오답은 피키 단어장에 자동 저장됩니다.
-- 카페별 친밀도 30에 레어 아이템이 열립니다. 피키카페 꾸미기에 사용할 수 있습니다.
-
-## 주의
-- 현재 어휘는 제공된 PDF에서 추출한 147개입니다. 800개 전체가 들어 있는 것은 아닙니다.
-- 브라우저 localStorage에 저장됩니다. 다른 기기와 동기화되지 않습니다.
-- GitHub Pages는 HTTPS로 열어야 브라우저 음성 합성 등이 안정적으로 동작합니다.
-- 기존 SPEAKY WORLD 사이트의 루트 index.html을 덮어쓰기 전에 백업하세요.
+## 중요
+- `index.html`은 학습 홈입니다. 워드빌리지 파일을 루트 `index.html`에 올리면 안 됩니다.
+- `word-village/index.html`은 워드빌리지 지도이며 이 폴더 구조를 반드시 보존하세요.
+- `assets/`와 `word-village/assets/`는 서로 다른 이미지 폴더입니다.
+- 기존 `초등 800단어` 상단 메뉴는 제거하고 `피키의 워드빌리지 · 필수 800단어`로 대체했습니다.
+- 배포 전에 현재 저장소를 Code > Download ZIP으로 백업하세요.
+- GitHub Pages는 main/(root) 설정입니다.
+- 실물 마이크 및 브라우저 E2E 테스트는 완료되지 않았습니다.

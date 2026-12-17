@@ -1,0 +1,44 @@
+
+:root{--ink:#68447e;--violet:#9a70df;--line:#e7d6f2;--cream:#fffafc}
+body{background:radial-gradient(ellipse at 15% 4%,#f7d6f0 0,transparent 34%),radial-gradient(ellipse at 90% 12%,#e5dbff 0,transparent 38%),linear-gradient(160deg,#fff8f8,#f6f0ff 55%,#fff4e7)!important}
+.wrap{max-width:1500px!important;padding:0 20px 24px!important}
+.header{position:sticky;top:0;z-index:50;border-radius:0 0 25px 25px!important;border:1px solid #e9d4f3!important;border-top:0!important;background:linear-gradient(100deg,#f5d7f5eF,#eee1ffef,#fff4f7ef)!important;box-shadow:0 7px 22px #8e65b021!important;min-height:78px;padding:12px 24px!important;backdrop-filter:blur(15px)}
+.brand{font-size:clamp(21px,2.1vw,31px)!important;letter-spacing:-.8px;color:#6c418e!important;text-shadow:0 2px #fff}
+.header .muted{font-size:12px!important}
+.stat{border-radius:30px!important;background:#fff9!important;border:1px solid #e7d6ed!important;box-shadow:inset 0 2px #fff;padding:10px 17px!important;font-weight:900}
+.nav{display:flex;justify-content:center;gap:8px;position:relative;z-index:2;background:#ffffffb8;padding:9px;border:1px solid #ead8f1;border-radius:40px;max-width:760px;margin:14px auto!important;box-shadow:0 4px 18px #b18cc01c}
+.nav button{border:0!important;border-radius:24px!important;background:transparent!important;padding:12px 18px!important;white-space:nowrap}
+.nav button.active{color:white!important;background:linear-gradient(135deg,#b68af0,#9368dc)!important;box-shadow:0 5px 12px #a17cbd55}
+.panel{border:2px solid #e6d2f3!important;background:linear-gradient(#fffdfdf5,#fff9fff5)!important;border-radius:30px!important;padding:23px!important;box-shadow:0 15px 45px #a789b01e!important}
+.hero{min-height:255px;position:relative;overflow:hidden;background:linear-gradient(105deg,#fce6f2 0%,#f8e9ff 55%,#e9f7ff 100%)!important;border:2px solid #fff;border-radius:26px!important;padding:34px 42px!important;box-shadow:inset 0 -7px 20px #d9b6dd22}
+.hero:before{content:"✦  ✿  ✦";position:absolute;right:18%;top:12%;font-size:33px;color:#d7a8e9;opacity:.6}
+.hero:after{content:"";position:absolute;right:7%;bottom:-30px;width:280px;height:120px;border-radius:50%;background:#fff8;filter:blur(24px)}
+.hero h1{font-size:clamp(27px,3.4vw,46px)!important;color:#784b95;letter-spacing:-1.6px;position:relative;z-index:1}
+.hero>div{position:relative;z-index:2;max-width:720px}
+.hero img{width:190px!important;height:195px!important;position:relative;z-index:2;filter:drop-shadow(0 12px 6px #a66aab30)}
+.grid{grid-template-columns:repeat(5,minmax(0,1fr))!important;gap:16px!important;margin-top:24px!important}
+.tile{min-height:265px!important;border:2px solid #e9d6ef!important;border-radius:24px!important;background:linear-gradient(160deg,#fff,#fff5fb)!important;box-shadow:0 7px 0 #ead8ec70,0 12px 22px #b39bb020;overflow:hidden;padding:13px 10px!important}
+.tile:hover{transform:translateY(-5px)!important;box-shadow:0 10px 0 #e4c7ee80,0 18px 28px #b39bb030}
+.tile:before{content:"";display:block;height:125px;border-radius:16px;background:linear-gradient(135deg,#fff0f7,#f4e9ff);background-size:cover;background-position:center;box-shadow:inset 0 -5px 14px #dfb8d320}
+.tile .emoji{position:absolute;top:48px;left:50%;transform:translateX(-50%);font-size:52px!important;filter:drop-shadow(0 5px 2px #ffffff)}
+.tile h3{font-size:16px!important;margin:12px 0 5px!important;color:#76518e}
+.tile .tag{font-size:12px!important}
+.tile .npc{font-size:12px!important}
+.tile:nth-child(5n+1):before{background:linear-gradient(140deg,#ffe1e8,#ffc7d8)}
+.tile:nth-child(5n+2):before{background:linear-gradient(140deg,#e6f8e3,#c6eac9)}
+.tile:nth-child(5n+3):before{background:linear-gradient(140deg,#eee4ff,#d9c8f9)}
+.tile:nth-child(5n+4):before{background:linear-gradient(140deg,#e0f4ff,#c3e5f7)}
+.tile:nth-child(5n+5):before{background:linear-gradient(140deg,#fff4d9,#ffdeb8)}
+.meter{height:10px!important;background:#f2e7f4!important}
+.meter>div{background:linear-gradient(90deg,#f8a7ca,#a783ed)!important}
+button{transition:transform .12s,background .12s;box-shadow:0 2px 0 #dfcce560}
+button:active{transform:translateY(2px)}
+.primary{background:linear-gradient(120deg,#b68beb,#9066d9)!important;color:white!important}
+.card{background:linear-gradient(145deg,#fff9fc,#f5edff)!important;box-shadow:0 10px 30px #ae8fb02b;max-width:720px!important;padding:34px!important}
+.rare{border-radius:23px!important;background:linear-gradient(#fff,#fff4fc)!important;box-shadow:0 6px 0 #ead8ed80;padding:14px!important}
+.rare img{height:175px!important}
+.rare strong{display:block;font-size:14px!important}
+.rare.locked{background:linear-gradient(#f8f5fa,#f2eef5)!important}
+.cafeFrame{height:860px!important;border:2px solid #ead4f2!important;border-radius:25px!important}
+@media(max-width:1100px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))!important}.hero{min-height:210px}.hero img{width:145px!important;height:155px!important}}
+@media(max-width:650px){.wrap{padding:0 9px 15px!important}.header{min-height:67px;padding:9px 12px!important;gap:6px}.brand{font-size:19px!important}.header .muted{font-size:10px!important}.stats{gap:4px}.stat{font-size:11px;padding:8px!important}.nav{border-radius:18px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:2px;padding:5px;margin:10px 0!important}.nav button{font-size:10px!important;white-space:normal;line-height:1.25;padding:9px 3px!important}.panel{padding:10px!important;border-radius:20px!important}.hero{padding:18px!important;min-height:175px}.hero h1{font-size:23px!important}.hero>div{max-width:75%;font-size:12px}.hero .muted{font-size:11px}.hero img{width:91px!important;height:116px!important;margin-right:-12px}.grid,.raregrid{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:10px!important;margin-top:12px!important}.tile{min-height:220px!important;padding:8px!important}.tile:before{height:93px}.tile .emoji{top:32px;font-size:43px!important}.tile h3{font-size:13px!important}.tile .tag,.tile .npc{font-size:10px!important}.card{padding:17px!important}.rare img{height:125px!important}.cafeFrame{height:950px!important}}
