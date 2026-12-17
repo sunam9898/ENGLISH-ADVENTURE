@@ -1,12 +1,14 @@
-# SPEAKY WORLD — ENGLISH-ADVENTURE 배포 수정본
+# SPEAKY WORLD — 독립 아이템 레이어 50종
 
-이 ZIP은 **기존 홈/1~12단원 말하기 + 피키 레스토랑 + 워드빌리지 800단어** 구조입니다.
+기존 영어 학습 기능과 `data.js`, `word-village/`는 유지하고 `index.html`, `avatar-items.json`, `assets/avatar/`를 교체합니다.
 
-## 중요
-- `index.html`은 학습 홈입니다. 워드빌리지 파일을 루트 `index.html`에 올리면 안 됩니다.
-- `word-village/index.html`은 워드빌리지 지도이며 이 폴더 구조를 반드시 보존하세요.
-- `assets/`와 `word-village/assets/`는 서로 다른 이미지 폴더입니다.
-- 기존 `초등 800단어` 상단 메뉴는 제거하고 `피키의 워드빌리지 · 필수 800단어`로 대체했습니다.
-- 배포 전에 현재 저장소를 Code > Download ZIP으로 백업하세요.
-- GitHub Pages는 main/(root) 설정입니다.
-- 실물 마이크 및 브라우저 E2E 테스트는 완료되지 않았습니다.
+## 구현
+- 아이템을 피키 캐릭터 이미지와 분리한 **투명 PNG 50개** (`assets/avatar/layers/`)
+- 각 PNG는 기본 피키와 같은 1130×1392 캔버스에 고정 좌표로 배치
+- 모자/옷/신발/액세서리/카페 소품 각각 하나씩 동시 착용, 해제, 브라우저 저장
+- `avatar_50_QA_contact_sheet.jpg`에서 50개 단일 착용 상태를 한눈에 확인 가능
+
+## 제한
+아이템 원본 시트에서 자동으로 외곽을 추출하고 좌표를 맞춘 결과입니다. 모든 조합의 겹침·레이어 순서까지 수동 검증한 것은 아닙니다. 특히 귀를 가리는 모자, 팔 위 의상, 손에 든 소품은 후속 픽셀 단위 보정이 필요할 수 있습니다.
+
+GitHub Pages: 기존 저장소 루트에 파일을 업로드하세요. **기존 data.js 및 word-village/를 삭제하지 마세요.**

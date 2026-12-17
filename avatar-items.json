@@ -1,0 +1,652 @@
+[
+  {
+    "id": "01_accessory_01_star_ribbon",
+    "category": "accessory",
+    "number": 1,
+    "name": "별 리본 배지",
+    "image": "assets/avatar/01_accessory_01_star_ribbon.png",
+    "layer": "assets/avatar/layers/01_accessory_01_star_ribbon.png",
+    "sprite_source": "independent_item_sheet",
+    "canvas": [
+      1130,
+      1392
+    ]
+  },
+  {
+    "id": "01_accessory_02_heart_necklace",
+    "category": "accessory",
+    "number": 2,
+    "name": "하트 목걸이",
+    "image": "assets/avatar/01_accessory_02_heart_necklace.png",
+    "layer": "assets/avatar/layers/01_accessory_02_heart_necklace.png",
+    "sprite_source": "independent_item_sheet",
+    "canvas": [
+      1130,
+      1392
+    ]
+  },
+  {
+    "id": "01_accessory_03_pearl_necklace",
+    "category": "accessory",
+    "number": 3,
+    "name": "진주 목걸이",
+    "image": "assets/avatar/01_accessory_03_pearl_necklace.png",
+    "layer": "assets/avatar/layers/01_accessory_03_pearl_necklace.png",
+    "sprite_source": "independent_item_sheet",
+    "canvas": [
+      1130,
+      1392
+    ]
+  },
+  {
+    "id": "01_accessory_04_bow_scarf",
+    "category": "accessory",
+    "number": 4,
+    "name": "리본 스카프",
+    "image": "assets/avatar/01_accessory_04_bow_scarf.png",
+    "layer": "assets/avatar/layers/01_accessory_04_bow_scarf.png",
+    "sprite_source": "independent_item_sheet",
+    "canvas": [
+      1130,
+      1392
+    ]
+  },
+  {
+    "id": "01_accessory_05_wings",
+    "category": "accessory",
+    "number": 5,
+    "name": "미니 날개",
+    "image": "assets/avatar/01_accessory_05_wings.png",
+    "layer": "assets/avatar/layers/01_accessory_05_wings.png",
+    "sprite_source": "independent_item_sheet",
+    "canvas": [
+      1130,
+      1392
+    ]
+  },
+  {
+    "id": "01_accessory_06_heart_glasses",
+    "category": "accessory",
+    "number": 6,
+    "name": "하트 안경",
+    "image": "assets/avatar/01_accessory_06_heart_glasses.png",
+    "layer": "assets/avatar/layers/01_accessory_06_heart_glasses.png",
+    "sprite_source": "independent_item_sheet",
+    "canvas": [
+      1130,
+      1392
+    ]
+  },
+  {
+    "id": "01_accessory_07_flower_pin",
+    "category": "accessory",
+    "number": 7,
+    "name": "꽃 헤어핀",
+    "image": "assets/avatar/01_accessory_07_flower_pin.png",
+    "layer": "assets/avatar/layers/01_accessory_07_flower_pin.png",
+    "sprite_source": "independent_item_sheet",
+    "canvas": [
+      1130,
+      1392
+    ]
+  },
+  {
+    "id": "01_accessory_08_star_earrings",
+    "category": "accessory",
+    "number": 8,
+    "name": "별 귀걸이",
+    "image": "assets/avatar/01_accessory_08_star_earrings.png",
+    "layer": "assets/avatar/layers/01_accessory_08_star_earrings.png",
+    "sprite_source": "independent_item_sheet",
+    "canvas": [
+      1130,
+      1392
+    ]
+  },
+  {
+    "id": "01_accessory_09_bracelet",
+    "category": "accessory",
+    "number": 9,
+    "name": "팔찌",
+    "image": "assets/avatar/01_accessory_09_bracelet.png",
+    "layer": "assets/avatar/layers/01_accessory_09_bracelet.png",
+    "sprite_source": "independent_item_sheet",
+    "canvas": [
+      1130,
+      1392
+    ]
+  },
+  {
+    "id": "01_accessory_10_crossbody_bag",
+    "category": "accessory",
+    "number": 10,
+    "name": "미니 크로스백",
+    "image": "assets/avatar/01_accessory_10_crossbody_bag.png",
+    "layer": "assets/avatar/layers/01_accessory_10_crossbody_bag.png",
+    "sprite_source": "independent_item_sheet",
+    "canvas": [
+      1130,
+      1392
+    ]
+  },
+  {
+    "id": "02_clothes_01_star_cape",
+    "category": "clothes",
+    "number": 1,
+    "name": "스타 망토",
+    "image": "assets/avatar/02_clothes_01_star_cape.png",
+    "layer": "assets/avatar/layers/02_clothes_01_star_cape.png",
+    "sprite_source": "independent_item_sheet",
+    "canvas": [
+      1130,
+      1392
+    ]
+  },
+  {
+    "id": "02_clothes_02_maid_dress",
+    "category": "clothes",
+    "number": 2,
+    "name": "메이드 원피스",
+    "image": "assets/avatar/02_clothes_02_maid_dress.png",
+    "layer": "assets/avatar/layers/02_clothes_02_maid_dress.png",
+    "sprite_source": "independent_item_sheet",
+    "canvas": [
+      1130,
+      1392
+    ]
+  },
+  {
+    "id": "02_clothes_03_sailor",
+    "category": "clothes",
+    "number": 3,
+    "name": "세일러복",
+    "image": "assets/avatar/02_clothes_03_sailor.png",
+    "layer": "assets/avatar/layers/02_clothes_03_sailor.png",
+    "sprite_source": "independent_item_sheet",
+    "canvas": [
+      1130,
+      1392
+    ]
+  },
+  {
+    "id": "02_clothes_04_hoodie",
+    "category": "clothes",
+    "number": 4,
+    "name": "후드티",
+    "image": "assets/avatar/02_clothes_04_hoodie.png",
+    "layer": "assets/avatar/layers/02_clothes_04_hoodie.png",
+    "sprite_source": "independent_item_sheet",
+    "canvas": [
+      1130,
+      1392
+    ]
+  },
+  {
+    "id": "02_clothes_05_cardigan",
+    "category": "clothes",
+    "number": 5,
+    "name": "가디건",
+    "image": "assets/avatar/02_clothes_05_cardigan.png",
+    "layer": "assets/avatar/layers/02_clothes_05_cardigan.png",
+    "sprite_source": "independent_item_sheet",
+    "canvas": [
+      1130,
+      1392
+    ]
+  },
+  {
+    "id": "02_clothes_06_heart_dress",
+    "category": "clothes",
+    "number": 6,
+    "name": "하트 원피스",
+    "image": "assets/avatar/02_clothes_06_heart_dress.png",
+    "layer": "assets/avatar/layers/02_clothes_06_heart_dress.png",
+    "sprite_source": "independent_item_sheet",
+    "canvas": [
+      1130,
+      1392
+    ]
+  },
+  {
+    "id": "02_clothes_07_overalls",
+    "category": "clothes",
+    "number": 7,
+    "name": "멜빵 바지",
+    "image": "assets/avatar/02_clothes_07_overalls.png",
+    "layer": "assets/avatar/layers/02_clothes_07_overalls.png",
+    "sprite_source": "independent_item_sheet",
+    "canvas": [
+      1130,
+      1392
+    ]
+  },
+  {
+    "id": "02_clothes_08_purple_jacket",
+    "category": "clothes",
+    "number": 8,
+    "name": "별무늬 재킷",
+    "image": "assets/avatar/02_clothes_08_purple_jacket.png",
+    "layer": "assets/avatar/layers/02_clothes_08_purple_jacket.png",
+    "sprite_source": "independent_item_sheet",
+    "canvas": [
+      1130,
+      1392
+    ]
+  },
+  {
+    "id": "02_clothes_09_knit_sweater",
+    "category": "clothes",
+    "number": 9,
+    "name": "니트 스웨터",
+    "image": "assets/avatar/02_clothes_09_knit_sweater.png",
+    "layer": "assets/avatar/layers/02_clothes_09_knit_sweater.png",
+    "sprite_source": "independent_item_sheet",
+    "canvas": [
+      1130,
+      1392
+    ]
+  },
+  {
+    "id": "02_clothes_10_princess_dress",
+    "category": "clothes",
+    "number": 10,
+    "name": "공주 드레스",
+    "image": "assets/avatar/02_clothes_10_princess_dress.png",
+    "layer": "assets/avatar/layers/02_clothes_10_princess_dress.png",
+    "sprite_source": "independent_item_sheet",
+    "canvas": [
+      1130,
+      1392
+    ]
+  },
+  {
+    "id": "03_shoes_01_ribbon_shoes",
+    "category": "shoes",
+    "number": 1,
+    "name": "리본 구두",
+    "image": "assets/avatar/03_shoes_01_ribbon_shoes.png",
+    "layer": "assets/avatar/layers/03_shoes_01_ribbon_shoes.png",
+    "sprite_source": "independent_item_sheet",
+    "canvas": [
+      1130,
+      1392
+    ]
+  },
+  {
+    "id": "03_shoes_02_star_sneakers",
+    "category": "shoes",
+    "number": 2,
+    "name": "별 운동화",
+    "image": "assets/avatar/03_shoes_02_star_sneakers.png",
+    "layer": "assets/avatar/layers/03_shoes_02_star_sneakers.png",
+    "sprite_source": "independent_item_sheet",
+    "canvas": [
+      1130,
+      1392
+    ]
+  },
+  {
+    "id": "03_shoes_03_bunny_slippers",
+    "category": "shoes",
+    "number": 3,
+    "name": "토끼 슬리퍼",
+    "image": "assets/avatar/03_shoes_03_bunny_slippers.png",
+    "layer": "assets/avatar/layers/03_shoes_03_bunny_slippers.png",
+    "sprite_source": "independent_item_sheet",
+    "canvas": [
+      1130,
+      1392
+    ]
+  },
+  {
+    "id": "03_shoes_04_bear_slippers",
+    "category": "shoes",
+    "number": 4,
+    "name": "곰돌이 슬리퍼",
+    "image": "assets/avatar/03_shoes_04_bear_slippers.png",
+    "layer": "assets/avatar/layers/03_shoes_04_bear_slippers.png",
+    "sprite_source": "independent_item_sheet",
+    "canvas": [
+      1130,
+      1392
+    ]
+  },
+  {
+    "id": "03_shoes_05_heart_boots",
+    "category": "shoes",
+    "number": 5,
+    "name": "하트 부츠",
+    "image": "assets/avatar/03_shoes_05_heart_boots.png",
+    "layer": "assets/avatar/layers/03_shoes_05_heart_boots.png",
+    "sprite_source": "independent_item_sheet",
+    "canvas": [
+      1130,
+      1392
+    ]
+  },
+  {
+    "id": "03_shoes_06_rainbow_shoes",
+    "category": "shoes",
+    "number": 6,
+    "name": "레인보우 슈즈",
+    "image": "assets/avatar/03_shoes_06_rainbow_shoes.png",
+    "layer": "assets/avatar/layers/03_shoes_06_rainbow_shoes.png",
+    "sprite_source": "independent_item_sheet",
+    "canvas": [
+      1130,
+      1392
+    ]
+  },
+  {
+    "id": "03_shoes_07_sparkle_shoes",
+    "category": "shoes",
+    "number": 7,
+    "name": "반짝 구두",
+    "image": "assets/avatar/03_shoes_07_sparkle_shoes.png",
+    "layer": "assets/avatar/layers/03_shoes_07_sparkle_shoes.png",
+    "sprite_source": "independent_item_sheet",
+    "canvas": [
+      1130,
+      1392
+    ]
+  },
+  {
+    "id": "03_shoes_08_star_boots",
+    "category": "shoes",
+    "number": 8,
+    "name": "별 부츠",
+    "image": "assets/avatar/03_shoes_08_star_boots.png",
+    "layer": "assets/avatar/layers/03_shoes_08_star_boots.png",
+    "sprite_source": "independent_item_sheet",
+    "canvas": [
+      1130,
+      1392
+    ]
+  },
+  {
+    "id": "03_shoes_09_check_sneakers",
+    "category": "shoes",
+    "number": 9,
+    "name": "체크 스니커즈",
+    "image": "assets/avatar/03_shoes_09_check_sneakers.png",
+    "layer": "assets/avatar/layers/03_shoes_09_check_sneakers.png",
+    "sprite_source": "independent_item_sheet",
+    "canvas": [
+      1130,
+      1392
+    ]
+  },
+  {
+    "id": "03_shoes_10_fur_boots",
+    "category": "shoes",
+    "number": 10,
+    "name": "퍼 부츠",
+    "image": "assets/avatar/03_shoes_10_fur_boots.png",
+    "layer": "assets/avatar/layers/03_shoes_10_fur_boots.png",
+    "sprite_source": "independent_item_sheet",
+    "canvas": [
+      1130,
+      1392
+    ]
+  },
+  {
+    "id": "04_hat_01_tiara",
+    "category": "hat",
+    "number": 1,
+    "name": "티아라",
+    "image": "assets/avatar/04_hat_01_tiara.png",
+    "layer": "assets/avatar/layers/04_hat_01_tiara.png",
+    "sprite_source": "independent_item_sheet",
+    "canvas": [
+      1130,
+      1392
+    ]
+  },
+  {
+    "id": "04_hat_02_beret",
+    "category": "hat",
+    "number": 2,
+    "name": "딸기 베레모",
+    "image": "assets/avatar/04_hat_02_beret.png",
+    "layer": "assets/avatar/layers/04_hat_02_beret.png",
+    "sprite_source": "independent_item_sheet",
+    "canvas": [
+      1130,
+      1392
+    ]
+  },
+  {
+    "id": "04_hat_03_bunny_headband",
+    "category": "hat",
+    "number": 3,
+    "name": "토끼 헤어밴드",
+    "image": "assets/avatar/04_hat_03_bunny_headband.png",
+    "layer": "assets/avatar/layers/04_hat_03_bunny_headband.png",
+    "sprite_source": "independent_item_sheet",
+    "canvas": [
+      1130,
+      1392
+    ]
+  },
+  {
+    "id": "04_hat_04_mint_bow",
+    "category": "hat",
+    "number": 4,
+    "name": "민트 리본",
+    "image": "assets/avatar/04_hat_04_mint_bow.png",
+    "layer": "assets/avatar/layers/04_hat_04_mint_bow.png",
+    "sprite_source": "independent_item_sheet",
+    "canvas": [
+      1130,
+      1392
+    ]
+  },
+  {
+    "id": "04_hat_05_headphones",
+    "category": "hat",
+    "number": 5,
+    "name": "별 헤드폰",
+    "image": "assets/avatar/04_hat_05_headphones.png",
+    "layer": "assets/avatar/layers/04_hat_05_headphones.png",
+    "sprite_source": "independent_item_sheet",
+    "canvas": [
+      1130,
+      1392
+    ]
+  },
+  {
+    "id": "04_hat_06_wizard_hat",
+    "category": "hat",
+    "number": 6,
+    "name": "마법사 모자",
+    "image": "assets/avatar/04_hat_06_wizard_hat.png",
+    "layer": "assets/avatar/layers/04_hat_06_wizard_hat.png",
+    "sprite_source": "independent_item_sheet",
+    "canvas": [
+      1130,
+      1392
+    ]
+  },
+  {
+    "id": "04_hat_07_top_hat",
+    "category": "hat",
+    "number": 7,
+    "name": "탑햇",
+    "image": "assets/avatar/04_hat_07_top_hat.png",
+    "layer": "assets/avatar/layers/04_hat_07_top_hat.png",
+    "sprite_source": "independent_item_sheet",
+    "canvas": [
+      1130,
+      1392
+    ]
+  },
+  {
+    "id": "04_hat_08_crown",
+    "category": "hat",
+    "number": 8,
+    "name": "왕관",
+    "image": "assets/avatar/04_hat_08_crown.png",
+    "layer": "assets/avatar/layers/04_hat_08_crown.png",
+    "sprite_source": "independent_item_sheet",
+    "canvas": [
+      1130,
+      1392
+    ]
+  },
+  {
+    "id": "04_hat_09_bunny_hood",
+    "category": "hat",
+    "number": 9,
+    "name": "토끼 후드",
+    "image": "assets/avatar/04_hat_09_bunny_hood.png",
+    "layer": "assets/avatar/layers/04_hat_09_bunny_hood.png",
+    "sprite_source": "independent_item_sheet",
+    "canvas": [
+      1130,
+      1392
+    ]
+  },
+  {
+    "id": "04_hat_10_bear_hood",
+    "category": "hat",
+    "number": 10,
+    "name": "곰돌이 후드",
+    "image": "assets/avatar/04_hat_10_bear_hood.png",
+    "layer": "assets/avatar/layers/04_hat_10_bear_hood.png",
+    "sprite_source": "independent_item_sheet",
+    "canvas": [
+      1130,
+      1392
+    ]
+  },
+  {
+    "id": "05_cafe_01_coffee",
+    "category": "cafe",
+    "number": 1,
+    "name": "커피잔",
+    "image": "assets/avatar/05_cafe_01_coffee.png",
+    "layer": "assets/avatar/layers/05_cafe_01_coffee.png",
+    "sprite_source": "independent_item_sheet",
+    "canvas": [
+      1130,
+      1392
+    ]
+  },
+  {
+    "id": "05_cafe_02_frappe",
+    "category": "cafe",
+    "number": 2,
+    "name": "프라페",
+    "image": "assets/avatar/05_cafe_02_frappe.png",
+    "layer": "assets/avatar/layers/05_cafe_02_frappe.png",
+    "sprite_source": "independent_item_sheet",
+    "canvas": [
+      1130,
+      1392
+    ]
+  },
+  {
+    "id": "05_cafe_03_strawberry_cake",
+    "category": "cafe",
+    "number": 3,
+    "name": "딸기 케이크",
+    "image": "assets/avatar/05_cafe_03_strawberry_cake.png",
+    "layer": "assets/avatar/layers/05_cafe_03_strawberry_cake.png",
+    "sprite_source": "independent_item_sheet",
+    "canvas": [
+      1130,
+      1392
+    ]
+  },
+  {
+    "id": "05_cafe_04_cupcake",
+    "category": "cafe",
+    "number": 4,
+    "name": "컵케이크",
+    "image": "assets/avatar/05_cafe_04_cupcake.png",
+    "layer": "assets/avatar/layers/05_cafe_04_cupcake.png",
+    "sprite_source": "independent_item_sheet",
+    "canvas": [
+      1130,
+      1392
+    ]
+  },
+  {
+    "id": "05_cafe_05_macaron",
+    "category": "cafe",
+    "number": 5,
+    "name": "마카롱",
+    "image": "assets/avatar/05_cafe_05_macaron.png",
+    "layer": "assets/avatar/layers/05_cafe_05_macaron.png",
+    "sprite_source": "independent_item_sheet",
+    "canvas": [
+      1130,
+      1392
+    ]
+  },
+  {
+    "id": "05_cafe_06_cookies",
+    "category": "cafe",
+    "number": 6,
+    "name": "쿠키",
+    "image": "assets/avatar/05_cafe_06_cookies.png",
+    "layer": "assets/avatar/layers/05_cafe_06_cookies.png",
+    "sprite_source": "independent_item_sheet",
+    "canvas": [
+      1130,
+      1392
+    ]
+  },
+  {
+    "id": "05_cafe_07_donut",
+    "category": "cafe",
+    "number": 7,
+    "name": "도넛",
+    "image": "assets/avatar/05_cafe_07_donut.png",
+    "layer": "assets/avatar/layers/05_cafe_07_donut.png",
+    "sprite_source": "independent_item_sheet",
+    "canvas": [
+      1130,
+      1392
+    ]
+  },
+  {
+    "id": "05_cafe_08_tray",
+    "category": "cafe",
+    "number": 8,
+    "name": "쟁반",
+    "image": "assets/avatar/05_cafe_08_tray.png",
+    "layer": "assets/avatar/layers/05_cafe_08_tray.png",
+    "sprite_source": "independent_item_sheet",
+    "canvas": [
+      1130,
+      1392
+    ]
+  },
+  {
+    "id": "05_cafe_09_teapot",
+    "category": "cafe",
+    "number": 9,
+    "name": "티포트",
+    "image": "assets/avatar/05_cafe_09_teapot.png",
+    "layer": "assets/avatar/layers/05_cafe_09_teapot.png",
+    "sprite_source": "independent_item_sheet",
+    "canvas": [
+      1130,
+      1392
+    ]
+  },
+  {
+    "id": "05_cafe_10_ice_cream",
+    "category": "cafe",
+    "number": 10,
+    "name": "아이스크림",
+    "image": "assets/avatar/05_cafe_10_ice_cream.png",
+    "layer": "assets/avatar/layers/05_cafe_10_ice_cream.png",
+    "sprite_source": "independent_item_sheet",
+    "canvas": [
+      1130,
+      1392
+    ]
+  }
+]
