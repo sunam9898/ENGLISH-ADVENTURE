@@ -23,13 +23,13 @@ function render(step){
  const korean=firstTime?'안녕, 피키! 나는 '+label+'야. 우리 카페에 온 걸 환영해!':'다시 만나서 반가워, 피키! '+label+'의 카페에 잘 왔어!';
  const english=step===0?hello:n[5];
  const translation=step===0?korean:'좋아! 여기서는 '+n[3]+'에 관한 영어 단어를 함께 배워 보자!';
- const col=current%5,row=Math.floor(current/5);
+ const col=current%5,row=Math.floor(current/5);const animalEmoji=['🐱','🦌','🦦','🐶','🐰','🦊','🐻','🐻‍❄️','🦝','🐯'][current];
  const actions=step===0?
   '<button type="button" class="primary" data-npc-reply="Hi, '+escapeHtml(n[0])+'!">Hi, '+escapeHtml(n[0])+'! 👋</button><button type="button" data-npc-reply="Nice to meet you!">Nice to meet you! 😊</button>':
   '<button type="button" class="primary" id="npcStartWords">📚 단어 공부 시작 →</button><button type="button" id="npcTalkAgain">대화 다시 하기</button>';
  target.innerHTML='<section class="npc-hello" aria-label="'+escapeHtml(label)+' NPC와 대화"><h2>💬 '+escapeHtml(label)+'와 대화하기</h2>'+
  '<div class="npc-chat"><div class="npc-portrait" role="img" aria-label="'+escapeHtml(n[1])+' 캐릭터">'+
- '<div class="npc-art" style="--npc-x:'+(col*25)+'%;--npc-y:'+(row*100)+'%"></div><span class="npc-fallback" aria-hidden="true">'+emoji+'</span></div>'+
+ '<div class="npc-art" style="--npc-x:'+(col*25)+'%;--npc-y:'+(row*100)+'%"></div><span class="npc-fallback" aria-hidden="true">'+animalEmoji+'</span></div>'+
  '<div class="npc-speech" aria-live="polite"><strong>🐾 '+escapeHtml(label)+' NPC</strong><div class="npc-en">'+escapeHtml(english)+'</div>'+
  '<div class="npc-ko">'+escapeHtml(translation)+'</div><button type="button" id="npcListenBtn" style="margin-top:10px">🔊 NPC 영어 듣기</button></div></div>'+
  (step===1?'<div class="npc-reply">🐥 피키: '+escapeHtml(selectedReply)+'</div>':'')+
