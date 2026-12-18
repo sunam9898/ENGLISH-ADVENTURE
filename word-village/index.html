@@ -151,7 +151,7 @@ byId('raregrid').innerHTML=CAFES.map((c,i)=>{
 const affinity=Math.max(0,Number(db.affinity[i])||0),unlocked=affinity>=30;
 const pct=Math.min(100,affinity/30*100);
 return `<div class="rare ${unlocked?'':'locked'}">
-<div class="rare-art"><img src="assets/레어_${String(i+1).padStart(2,'0')}.png" alt="${c[4]}" loading="lazy"></div>
+<div class="rare-art"><img src="assets/레어_${String(i+1).padStart(2,'0')}.png?v=rare-png-790c2ff" alt="${c[4]}" loading="lazy"></div>
 <strong>${c[4]}</strong>
 <small>${c[1]} 카페 · 친밀도 <b>${affinity}/30</b></small>
 <div class="rare-meter" role="progressbar" aria-label="${c[1]} 카페 친밀도" aria-valuemin="0" aria-valuemax="30" aria-valuenow="${Math.min(30,affinity)}"><span style="width:${pct}%"></span></div>
