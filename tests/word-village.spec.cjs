@@ -8,6 +8,30 @@ const devices=[
 ];
 for(const d of devices){
  test.describe(d.name,()=>{
+  test('embedded SPEAKY home shows labels and movable Piki',async()=>{
+   const browser=await (d.browserName==='webkit'?webkit:chromium).launch();
+   const context=await browser.newContext({viewport:d.viewport,isMobile:!!d.isMobile,hasTouch:!!d.hasTouch});
+   const page=await context.newPage();
+   const errors=[];page.on('pageerror',e=>errors.push(e.message));
+   await page.goto('http://127.0.0.1:8765/index.html',{waitUntil:'domcontentloaded'});
+   await page.locator('[data-page="village"]').first().click();
+   const frame=page.frameLocator('#villageFrame');
+   await expect(frame.locator('#mapPins .cafe-label')).toHaveCount(10);
+   const labels=await frame.locator('#mapPins .cafe-label').first().evaluate(el=>{const r=el.getBoundingClientRect(),p=el.closest('#mapViewport').getBoundingClientRect(),c=getComputedStyle(el);return {visible:r.width>10&&r.height>10&&r.left>=p.left-10&&r.top>=p.top-10,display:c.display,opacity:c.opacity}});
+   expect(labels.visible).toBe(true);
+   const token=frame.locator('#mapPiki');
+   await expect(token).toBeVisible();
+   const before=await token.evaluate(el=>el.style.left);
+   await frame.locator('[data-move="right"]').dispatchEvent('pointerdown',{pointerId:1});
+   await page.waitForTimeout(250);
+   await frame.locator('[data-move="right"]').dispatchEvent('pointerup',{pointerId:1});
+   expect(await token.evaluate(el=>el.style.left)).not.toBe(before);
+   await frame.locator('#mapPins .cafe-label').first().click();
+   await expect(frame.locator('#study')).toBeVisible();
+   expect(errors).toEqual([]);
+   await browser.close();
+  });
+
   
   test('map, 10 cafe labels, walking, and cafe entry',async()=>{
    const browser=await (d.browserName==='webkit'?webkit:chromium).launch();
