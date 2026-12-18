@@ -1,0 +1,1 @@
+module.exports={testDir:'./tests',timeout:30000,expect:{timeout:10000},use:{baseURL:process.env.PLAYWRIGHT_BASE_URL||'http://127.0.0.1:8765',trace:'retain-on-failure'},reporter:'line',workers:1};
