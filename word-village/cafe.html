@@ -237,6 +237,6 @@ let dragPiki=null;piki.addEventListener('pointerdown',e=>{e.preventDefault();e.s
 piki.addEventListener('pointermove',e=>{if(!dragPiki||!piki.hasPointerCapture(e.pointerId))return;const r=cafe.getBoundingClientRect(),dx=(e.clientX-dragPiki.x)/r.width*100,dy=(e.clientY-dragPiki.y)/r.height*100;if(!dragPiki.moved&&Math.abs(dx)+Math.abs(dy)>1){snapshot();dragPiki.moved=true}pikiPos.x=clamp(dragPiki.px+dx,7,93);pikiPos.y=clamp(dragPiki.py+dy,19,89);drawPiki()});
 piki.addEventListener('pointerup',()=>{dragPiki=null;save()});piki.addEventListener('pointercancel',()=>{dragPiki=null;save()});
 refreshEconomyValues();
-try{const raw=localStorage.getItem('speaky_cafe_clean_v4')||null;if(raw){const s=JSON.parse(raw);const counts={};placed=(s.placed||[]).filter(p=>{const item=items.find(i=>i.name===p.name);if(!item)return false;if(item.rare)return unlockedRare.includes(item.cafe);counts[p.name]=(counts[p.name]||0)+1;return counts[p.name]<=(Number(owned[p.name])||0)});chosen=s.chosen||1;pikiPos=s.pikiPos||pikiPos}}catch(e){}
+try{const raw=localStorage.getItem('speaky_cafe_clean_v4')||null;if(raw){const s=JSON.parse(raw);const counts={};placed=(s.placed||[]).filter(p=>{const item=items.find(i=>i.name===p.name);if(!item)return false;if(item.rare)return unlockedRare.includes(item.cafe);counts[p.name]=(counts[p.name]||0)+1;return counts[p.name]<=(Number(owned[p.name])||0)});chosen=[2,3,4,5].includes(s.chosen)?s.chosen:2;pikiPos=s.pikiPos||pikiPos}}catch(e){}
 drawPiki();updatePikiButtons();renderShop();render();save();
 </script></body></html>
