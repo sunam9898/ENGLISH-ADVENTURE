@@ -102,6 +102,25 @@ $('#nav').addEventListener('click',e=>{let b=e.target.closest('[data-page]');if(
 function getVillageState(){try{return JSON.parse(localStorage.getItem('speaky_word_village_v1')||'{}')||{}}catch(e){return {}}}
 function getVillagePoints(){return Math.max(0,Number(getVillageState().points)||0)}
 function updateSpeakingBoard(){const grid=document.getElementById('speakingLessonGrid');grid.innerHTML=document.getElementById('lessonGrid').innerHTML;}
+window.speakyCafePurchase=function(name,price){
+ price=Number(price);
+ if(!Number.isFinite(price)||price<0||!name)return {ok:false,error:'구매 정보 오류'};
+ let village={};try{village=JSON.parse(localStorage.getItem('speaky_word_village_v1')||'{}')||{}}catch{}
+ const vp=Math.max(0,Number(village.points)||0),mp=Math.max(0,Number(state.points)||0);
+ if(vp+mp<price)return {ok:false,error:'포인트 부족',balance:vp+mp};
+ const useVillage=Math.min(vp,price);
+ village.points=vp-useVillage;
+ state.points=mp-(price-useVillage);
+ const ownedKey='speaky_cafe_owned_v1';
+ let owned={};try{owned=JSON.parse(localStorage.getItem(ownedKey)||'{}')||{}}catch{}
+ owned[name]=(Number(owned[name])||0)+1;
+ try{
+  localStorage.setItem('speaky_word_village_v1',JSON.stringify(village));
+  localStorage.setItem(ownedKey,JSON.stringify(owned));
+  save();stats();syncCafe();
+  return {ok:true,balance:state.points+village.points,owned:owned[name]};
+ }catch(e){return {ok:false,error:'저장 실패'}}
+};
 function syncCafe(){const frame=document.getElementById('cafeFrame');if(frame?.contentWindow){frame.contentWindow.postMessage({type:'speaky-refresh'},location.origin)}}
 window.addEventListener('message',e=>{if(e.origin!==location.origin)return;if(e.data?.type==='speaky-points-changed'){stats();syncCafe()}if(e.data?.type==='speaky-request'){syncCafe()}});
 window.addEventListener('storage',e=>{if(['speaky12_v1','speaky_word_village_v1'].includes(e.key))stats()});
