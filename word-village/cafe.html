@@ -65,13 +65,14 @@ button:hover{background:#f6eafa}button:focus-visible{outline:3px solid #a276ce}b
  .scene{min-height:0}
 }
 
-/* Make the controllable Piki obvious without changing its artwork. */
-.piki{z-index:9!important;width:clamp(94px,10vw,138px)!important;max-height:29%!important;filter:drop-shadow(0 0 9px #fff) drop-shadow(0 0 13px #f5a1df) drop-shadow(0 7px 4px #73536d80)!important;animation:piki-idle 1.7s ease-in-out infinite alternate}
-.piki.is-moving{animation:piki-step .18s ease-in-out infinite alternate;filter:drop-shadow(0 0 11px #fff) drop-shadow(0 0 17px #a96bf5) drop-shadow(0 7px 5px #73536d80)!important}
-@keyframes piki-idle{from{transform:translate(-50%,-50%) scale(1)}to{transform:translate(-50%,-53%) scale(1.045)}}
-@keyframes piki-step{from{transform:translate(-50%,-50%) rotate(-3deg)}to{transform:translate(-50%,-54%) rotate(3deg)}}
-.piki-label{position:absolute;z-index:10;left:48%;top:66%;transform:translate(-50%,-190%);background:#fff8ffef;border:2px solid #dca5f3;border-radius:999px;padding:5px 11px;color:#74349b;font-size:13px;font-weight:900;white-space:nowrap;pointer-events:none;box-shadow:0 3px 9px #5b336b40}
-.scene-hint{font-weight:900!important;font-size:13px!important;color:#69308e!important;border:2px solid #d5b0ef!important}
+/* Subtle visual cue and smooth character movement. */
+.piki{z-index:9!important;width:clamp(94px,10vw,138px)!important;max-height:29%!important;filter:drop-shadow(0 0 7px #fff) drop-shadow(0 0 9px #f3b5e9) drop-shadow(0 6px 4px #73536d66)!important;transition:left .13s ease-out,top .13s ease-out,filter .2s ease!important;animation:piki-idle 2.8s ease-in-out infinite alternate;will-change:left,top}
+.piki.is-moving{animation:piki-walk .26s ease-in-out infinite alternate;filter:drop-shadow(0 0 8px #fff) drop-shadow(0 0 11px #d7a2f5) drop-shadow(0 6px 4px #73536d66)!important}
+@keyframes piki-idle{from{transform:translate(-50%,-50%)}to{transform:translate(-50%,-51.5%)}}
+@keyframes piki-walk{from{transform:translate(-50%,-50%)}to{transform:translate(-50%,-52%)}}
+.piki-label{position:absolute;z-index:10;left:48%;top:66%;transform:translate(-50%,-215%);color:#f3a323;font-size:25px;font-weight:900;line-height:1;white-space:nowrap;pointer-events:none;text-shadow:0 2px #fff,2px 0 #fff,-2px 0 #fff,0 -2px #fff,0 3px 7px #8b569c80;animation:piki-sparkle 2s ease-in-out infinite alternate;transition:left .13s ease-out,top .13s ease-out}
+@keyframes piki-sparkle{from{opacity:.75;transform:translate(-50%,-215%) scale(.9)}to{opacity:1;transform:translate(-50%,-225%) scale(1.08)}}
+.scene-hint{font-weight:800!important;font-size:12px!important;color:#69308e!important;border:2px solid #d5b0ef!important}
 @media(prefers-reduced-motion:reduce){.piki,.piki.is-moving{animation:none}}
 </style><style>
 :root{--violet:#a77ae3}
@@ -90,7 +91,7 @@ body{background:linear-gradient(145deg,#fce6f6,#f4ebff)!important}
 <div class="workspace">
 <section class="scene" id="cafe" aria-label="피키카페 꾸미기 공간"><div class="scene-title">☕ Piki Café</div>
 <img class="piki" id="piki" src="assets/piki_option_1.png" alt="카페 안에서 움직이는 피키" draggable="false">
-<div class="piki-label" id="pikiMoveLabel">🐰 나를 움직여 봐! ↕ ↔</div>
+<div class="piki-label" id="pikiMoveLabel" aria-label="움직일 수 있는 피키">✦ ✦</div>
 <div class="scene-hint">🐰 피키 이동: 키보드 방향키 ↑ ↓ ← → 또는 WASD · 마우스로 드래그</div>
 <div class="dpad"><button data-move="up" aria-label="위로 이동">▲</button><button data-move="left" aria-label="왼쪽 이동">◀</button><button data-move="down" aria-label="아래로 이동">▼</button><button data-move="right" aria-label="오른쪽 이동">▶</button></div></section>
 <aside class="shop"><div class="shop-head">🛍 꾸미기 상점 <span style="font-size:11px;color:#a28aaf">· 여러 개 배치 가능</span></div><div id="shopBalance" role="status" style="font-weight:900;color:#8752ac;padding:7px 10px">🪙 보유 포인트 확인 중</div><div class="tabs" id="tabs"></div><div class="cards" id="cards"></div></aside></div>
@@ -157,12 +158,10 @@ function updatePikiButtons(){for(let i=1;i<=3;i++)document.getElementById('pikiB
 let pikiMoveTimer;
 function highlightPiki(){
  piki.classList.add('is-moving');
- const label=document.getElementById('pikiMoveLabel');
- if(label)label.textContent='🐰 피키 이동 중!';
  clearTimeout(pikiMoveTimer);
- pikiMoveTimer=setTimeout(()=>{piki.classList.remove('is-moving');if(label)label.textContent='🐰 나를 움직여 봐! ↕ ↔'},420);
+ pikiMoveTimer=setTimeout(()=>piki.classList.remove('is-moving'),220);
 }
-function drawPiki(){piki.src='assets/piki_option_'+chosen+'.png';piki.style.left=pikiPos.x+'%';piki.style.top=pikiPos.y+'%';const label=document.getElementById('pikiMoveLabel');if(label){label.style.left=pikiPos.x+'%';label.style.top=pikiPos.y+'%'}}
+function drawPiki(){const src='assets/piki_option_'+chosen+'.png';if(!piki.getAttribute('src')?.endsWith(src))piki.src=src;piki.style.left=pikiPos.x+'%';piki.style.top=pikiPos.y+'%';const label=document.getElementById('pikiMoveLabel');if(label){label.style.left=pikiPos.x+'%';label.style.top=pikiPos.y+'%'}}
 function setPiki(n){if(chosen!==n){snapshot();chosen=n;drawPiki();updatePikiButtons();save()}}
 function movePiki(dx,dy){pikiPos.x=clamp(pikiPos.x+dx,7,93);pikiPos.y=clamp(pikiPos.y+dy,19,89);drawPiki();highlightPiki();save()}
 function refreshEconomyValues(){
