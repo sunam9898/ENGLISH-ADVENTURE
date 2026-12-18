@@ -202,23 +202,13 @@ const WALK_SEGMENTS=WALK_PATHS.flatMap(path=>path.slice(1).map((b,i)=>[path[i],b
 function nearestWalkPoint(x,y){let best=null,d2=Infinity;for(const [a,b] of WALK_SEGMENTS){let vx=b[0]-a[0],vy=b[1]-a[1],l=vx*vx+vy*vy||1,t=Math.max(0,Math.min(1,((x-a[0])*vx+(y-a[1])*vy)/l)),px=a[0]+vx*t,py=a[1]+vy*t,dd=(px-x)**2+(py-y)**2;if(dd<d2){d2=dd;best={x:px,y:py,dist:Math.sqrt(dd)}}}return best}
 function walkConstrained(dx,dy){
  const mag=Math.hypot(dx,dy);if(!mag)return;
- const ux=dx/mag,uy=dy/mag,step=Math.min(6,mag);
- const current=nearestWalkPoint(pikiXY.x,pikiXY.y);if(!current)return;
- // Find the best nearby path segment in the requested direction. Junctions can be entered from either side.
- let best=null,score=-Infinity;
- for(const [a,b] of WALK_SEGMENTS){
-  const vx=b[0]-a[0],vy=b[1]-a[1],len=Math.hypot(vx,vy);if(len<.01)continue;
-  const t=Math.max(0,Math.min(1,((current.x-a[0])*vx+(current.y-a[1])*vy)/(len*len)));
-  const px=a[0]+vx*t,py=a[1]+vy*t,dist=Math.hypot(px-current.x,py-current.y);
-  if(dist>10)continue;
-  const alignment=(vx*ux+vy*uy)/len,dir=alignment>=0?1:-1;
-  const nt=Math.max(0,Math.min(1,t+dir*step/len));
-  const nx=a[0]+vx*nt,ny=a[1]+vy*nt;
-  const progress=(nx-current.x)*ux+(ny-current.y)*uy;
-  const gain=progress-dist*.5;
-  if(progress>.15&&gain>score){score=gain;best={x:nx,y:ny,dist}}
- }
- if(best){pikiXY={x:best.x,y:best.y};updateMap()}
+ const step=Math.min(9,mag),tx=pikiXY.x+dx/mag*step,ty=pikiXY.y+dy/mag*step;
+ const snapped=nearestWalkPoint(tx,ty);
+ if(!snapped)return;
+ // Follow the nearest visible walkway; never freeze at a junction or a segment endpoint.
+ if(snapped.dist<32){pikiXY={x:snapped.x,y:snapped.y}}
+ else {pikiXY={x:Math.max(30,Math.min(MAP_W-20,tx)),y:Math.max(45,Math.min(MAP_H-20,ty))}}
+ updateMap();
 }
 function visitNearby(){if(nearCafe>=0)openCafe(nearCafe)}
 function resetPiki(){pikiXY={x:760,y:682};pointerTarget=null;updateMap()}
@@ -228,9 +218,9 @@ const keyDirs={ArrowUp:'up',ArrowDown:'down',ArrowLeft:'left',ArrowRight:'right'
 document.addEventListener('keydown',e=>{let dir=keyDirs[e.key];if(!dir||!byId('village')||byId('village').classList.contains('hidden'))return;if(['INPUT','TEXTAREA','SELECT'].includes(document.activeElement.tagName))return;e.preventDefault();moveKeys.add(dir)});
 document.addEventListener('keyup',e=>{if(keyDirs[e.key])moveKeys.delete(keyDirs[e.key])});window.addEventListener('message',e=>{if(e.origin!==location.origin||!e.data||e.data.type!=='SPEAKY_MAP_KEY')return;let dir=keyDirs[e.data.key];if(!dir)return;if(e.data.down){moveKeys.add(dir);movePiki(({left:-12,right:12}[dir]||0),({up:-12,down:12}[dir]||0));}else moveKeys.delete(dir)});
 window.addEventListener('blur',()=>moveKeys.clear());
-document.querySelectorAll('[data-move]').forEach(btn=>{const start=e=>{e.preventDefault();moveKeys.add(btn.dataset.move);btn.setPointerCapture?.(e.pointerId)},stop=e=>{e.preventDefault();moveKeys.delete(btn.dataset.move)};btn.addEventListener('pointerdown',start);['pointerup','pointercancel','lostpointercapture','pointerleave'].forEach(t=>btn.addEventListener(t,stop))});
-let pointerTarget=null;mapViewport.addEventListener('pointerdown',e=>{if(e.target.closest('button'))return;let r=mapViewport.getBoundingClientRect();if(!r.width||!r.height)return;pointerTarget={x:(e.clientX-r.left)/r.width*1600,y:(e.clientY-r.top)/r.height*900};mapViewport.setPointerCapture?.(e.pointerId)});
-mapViewport.addEventListener('pointerup',()=>pointerTarget=null);
+document.querySelectorAll('[data-move]').forEach(btn=>{const start=e=>{e.preventDefault();moveKeys.add(btn.dataset.move);btn.setPointerCapture?.(e.pointerId);movePiki(({left:-12,right:12}[btn.dataset.move]||0),({up:-12,down:12}[btn.dataset.move]||0))},stop=e=>{e.preventDefault();moveKeys.delete(btn.dataset.move)};btn.addEventListener('pointerdown',start);['pointerup','pointercancel','lostpointercapture','pointerleave'].forEach(t=>btn.addEventListener(t,stop))});
+let pointerTarget=null;mapViewport.addEventListener('pointerdown',e=>{if(e.target.closest('button'))return;let r=mapViewport.getBoundingClientRect();if(!r.width||!r.height)return;pointerTarget={x:(e.clientX-r.left)/r.width*MAP_W,y:(e.clientY-r.top)/r.height*MAP_H};mapViewport.setPointerCapture?.(e.pointerId)});
+mapViewport.addEventListener('pointerup',()=>pointerTarget=null);mapViewport.addEventListener('pointercancel',()=>pointerTarget=null);
 function pointerWalk(){if(pointerTarget){let dx=pointerTarget.x-pikiXY.x,dy=pointerTarget.y-pikiXY.y,dist=Math.hypot(dx,dy);if(dist>8){let prev={...pikiXY};movePiki(dx/dist*5,dy/dist*5);if(Math.hypot(prev.x-pikiXY.x,prev.y-pikiXY.y)<.1)pointerTarget=null}else pointerTarget=null}requestAnimationFrame(pointerWalk)}
 const pins=byId('mapPins');pins.innerHTML=MAP_CAFES.map(([x,y],i)=>`<button class="map-pin cafe-label" style="left:${x/MAP_W*100}%;top:${y/MAP_H*100}%" aria-label="${CAFES[i][1]} 카페 위치" title="${CAFES[i][1]} 카페"><span>${i+1}. ${CAFES[i][1]}</span></button>`).join('');
 pins.querySelectorAll('button').forEach((btn,i)=>btn.addEventListener('click',()=>{pointerTarget=null;moveKeys.clear();openCafe(i)}));
