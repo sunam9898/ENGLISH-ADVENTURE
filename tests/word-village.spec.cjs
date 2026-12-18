@@ -8,6 +8,28 @@ const devices=[
 ];
 for(const d of devices){
  test.describe(d.name,()=>{
+  test('all 10 NPC greetings lead to the existing vocabulary setup',async()=>{
+   const browser=await (d.browserName==='webkit'?webkit:chromium).launch();
+   const context=await browser.newContext({viewport:d.viewport,isMobile:!!d.isMobile,hasTouch:!!d.hasTouch});
+   const page=await context.newPage();const errors=[];
+   page.on('pageerror',e=>errors.push(e.message));
+   await page.goto('http://127.0.0.1:8765/word-village/index.html?embed=1',{waitUntil:'domcontentloaded'});
+   for(let i=0;i<10;i++){
+    await page.locator('#mapPins .cafe-label').nth(i).click();
+    await expect(page.locator('#studyBody .npc-hello')).toBeVisible();
+    await expect(page.locator('#studyBody .npc-speech .npc-en')).toContainText('Piki');
+    await page.locator('#studyBody [data-npc-reply]').first().click();
+    await expect(page.locator('#studyBody .npc-reply')).toBeVisible();
+    await page.locator('#npcStartWords').click();
+    await expect(page.locator('#studyBody #count')).toHaveCount(0);
+    await expect(page.locator('#studyBody')).toContainText('오늘의 학습');
+   }
+   await page.locator('#mapPins .cafe-label').first().click();
+   await expect(page.locator('#studyBody .npc-speech .npc-en')).toContainText('Welcome back');
+   expect(errors).toEqual([]);
+   await browser.close();
+  });
+
   test('map survives damaged existing SPEAKY save',async()=>{
    const browser=await (d.browserName==='webkit'?webkit:chromium).launch();
    const context=await browser.newContext({viewport:d.viewport,isMobile:!!d.isMobile,hasTouch:!!d.hasTouch});
