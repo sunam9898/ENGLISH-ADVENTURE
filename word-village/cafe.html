@@ -101,21 +101,17 @@ function refreshEconomy(){
  if(typeof renderShop==='function')renderShop();
 }
 function purchase(item){
- const village=readJSON(VILLAGE_KEY),main=readJSON(MAIN_KEY),price=Math.max(0,Number(item.price)||0);
- const vp=Math.max(0,Number(village.points)||0),mp=Math.max(0,Number(main.points)||0);
- if(vp+mp<price){setStatus('포인트가 부족해요! 필요한 포인트: '+price+'P · 보유: '+(vp+mp)+'P');return false}
- let remaining=price;
- const spendVillage=Math.min(vp,remaining);village.points=vp-spendVillage;remaining-=spendVillage;
- main.points=mp-remaining;
- try{
-  localStorage.setItem(VILLAGE_KEY,JSON.stringify(village));
-  localStorage.setItem(MAIN_KEY,JSON.stringify(main));
-  owned[item.name]=(Number(owned[item.name])||0)+1;
-  localStorage.setItem(OWNED_KEY,JSON.stringify(owned));
- }catch(e){setStatus('구매 저장에 실패했어요. 저장소를 확인해 주세요.');return false}
+ const price=Number(item.price)||0;
+ if(typeof window.parent.speakyCafePurchase!=='function'){
+  setStatus('구매 기능 연결 중이에요. 페이지를 새로고침해 주세요.');return false;
+ }
+ const result=window.parent.speakyCafePurchase(item.name,price);
+ if(!result?.ok){
+  setStatus(result?.error==='포인트 부족'?'포인트가 부족해요. 필요 '+price+'P · 보유 '+(result.balance||0)+'P':'구매 실패: '+(result?.error||'잠시 후 다시 시도해 주세요.'));
+  return false;
+ }
  refreshEconomy();
- window.parent.postMessage({type:'speaky-points-changed'},location.origin);
- setStatus(item.label+' 구매 완료! '+price+'P 사용했어요.');
+ setStatus(item.label+' 구매 완료! '+price+'P 차감 · 잔액 '+result.balance+'P');
  return true;
 }
 window.addEventListener('message',e=>{if(e.origin!==location.origin)return;if(['speaky-sync','speaky-refresh'].includes(e.data?.type))refreshEconomy()});
