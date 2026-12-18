@@ -8,6 +8,25 @@ const devices=[
 ];
 for(const d of devices){
  test.describe(d.name,()=>{
+  test('map survives damaged existing SPEAKY save',async()=>{
+   const browser=await (d.browserName==='webkit'?webkit:chromium).launch();
+   const context=await browser.newContext({viewport:d.viewport,isMobile:!!d.isMobile,hasTouch:!!d.hasTouch});
+   await context.addInitScript(()=>{localStorage.setItem('speaky12_v1','{invalid saved JSON');});
+   const page=await context.newPage();
+   await page.goto('http://127.0.0.1:8765/word-village/index.html?embed=1',{waitUntil:'domcontentloaded'});
+   await expect(page.locator('#mapPins .cafe-label')).toHaveCount(10);
+   const piki=page.locator('#mapPiki');
+   await expect(piki).toHaveCSS('left',/px/);
+   const x=await piki.evaluate(el=>el.style.left);
+   await page.locator('[data-move="right"]').dispatchEvent('pointerdown',{pointerId:1});
+   await page.waitForTimeout(250);
+   await page.locator('[data-move="right"]').dispatchEvent('pointerup',{pointerId:1});
+   expect(await piki.evaluate(el=>el.style.left)).not.toBe(x);
+   await page.locator('#mapPins .cafe-label').first().click();
+   await expect(page.locator('#study')).toBeVisible();
+   await browser.close();
+  });
+
   test('embedded SPEAKY home shows labels and movable Piki',async()=>{
    const browser=await (d.browserName==='webkit'?webkit:chromium).launch();
    const context=await browser.newContext({viewport:d.viewport,isMobile:!!d.isMobile,hasTouch:!!d.hasTouch});
