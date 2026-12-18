@@ -146,6 +146,17 @@ body{background:linear-gradient(145deg,#fce6f6,#f4ebff)!important}
 .item button{margin-top:auto}
 .item .rare-note{font-size:10px;color:#855a9e}
 @media(max-width:760px){.item-art{min-height:70px;padding-bottom:24px}.item-art img{height:51px}.item-counts span{font-size:9px;padding:2px 3px}}
+</style><style>
+/* Keep inventory badges below artwork, never overlapping the item image. */
+.item-art{display:flex!important;flex-direction:column!important;align-items:center!important;justify-content:flex-start!important;gap:7px!important;padding:7px 2px 0!important;min-height:0!important}
+.item-art img{display:block!important;width:100%!important;height:88px!important;object-fit:contain!important;flex:0 0 auto!important}
+.item-counts{position:static!important;inset:auto!important;display:flex!important;flex-direction:row!important;flex-wrap:wrap!important;justify-content:center!important;align-items:center!important;gap:4px!important;width:100%!important}
+.item-counts span{font-size:10px!important;padding:3px 5px!important}
+@media(max-width:760px){
+ .item-art{gap:4px!important;padding-top:3px!important}
+ .item-art img{height:57px!important}
+ .item-counts span{font-size:9px!important;padding:2px 3px!important}
+}
 </style></head><body>
 <div class="app">
 <header class="top"><div><div class="brand">🐰 SPEAKY WORLD · 피키카페</div></div>
