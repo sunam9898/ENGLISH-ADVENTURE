@@ -169,6 +169,7 @@ return `<div class="rare ${unlocked?'':'locked'}">
 }
 window.addEventListener('message',e=>{if(e.data?.type==='speaky-request')persist()});renderCafes();persist();
 
+</script><script id="speaky-village-map-independent">
 // 2D top-down village navigation: coordinates correspond to the map artwork.
 const MAP_CAFES=[[606,274],[975,272],[1270,337],[490,942],[251,449],[1090,614],[1204,912],[891,939],[214,884],[477,609]];
 let pikiXY={x:760,y:682},nearCafe=-1,mapScale=1,mapOffset={x:0,y:0},moveKeys=new Set(),movementHandle=null;
