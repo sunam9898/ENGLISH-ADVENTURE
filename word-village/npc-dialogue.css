@@ -1,0 +1,20 @@
+
+/* Scoped entirely to Word Village NPC greeting; no global styles. */
+#studyBody .npc-hello{max-width:790px;margin:0 auto;padding:18px;border:2px solid #ead8f5;border-radius:22px;background:linear-gradient(135deg,#fff9f2,#fff5ff);box-shadow:0 7px 22px #9e74ba17}
+#studyBody .npc-hello h2{margin:0 0 10px;font-size:clamp(18px,3vw,24px);color:#754b9c}
+#studyBody .npc-chat{display:grid;grid-template-columns:minmax(108px,180px) minmax(0,1fr);align-items:center;gap:14px}
+#studyBody .npc-portrait{width:100%;max-width:180px;aspect-ratio:1;position:relative;margin:auto;display:grid;place-items:center}
+#studyBody .npc-art{width:100%;height:100%;background-image:url('assets/npc-sprite.webp');background-repeat:no-repeat;background-size:500% 200%;background-position:var(--npc-x) var(--npc-y);filter:drop-shadow(0 5px 4px #9e83a32e)}
+#studyBody .npc-fallback{display:none;font-size:70px}
+#studyBody .npc-art.no-image{display:none}
+#studyBody .npc-art.no-image+.npc-fallback{display:block}
+#studyBody .npc-speech{position:relative;background:white;border:2px solid #dcbbe9;border-radius:22px;padding:16px;min-width:0;box-shadow:0 5px 15px #a98ab51c}
+#studyBody .npc-speech:before{content:"";position:absolute;left:-10px;top:45%;width:16px;height:16px;background:#fff;border-left:2px solid #dcbbe9;border-bottom:2px solid #dcbbe9;transform:rotate(45deg)}
+#studyBody .npc-speech strong{display:block;font-size:14px;color:#8654af;margin-bottom:7px}
+#studyBody .npc-speech .npc-en{font-size:clamp(17px,2.6vw,22px);font-weight:900;color:#654180;line-height:1.5}
+#studyBody .npc-speech .npc-ko{margin-top:7px;font-size:14px;color:#806b91}
+#studyBody .npc-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px;justify-content:center}
+#studyBody .npc-actions button{min-height:44px;padding:10px 14px}
+#studyBody .npc-reply{background:#e9f9f3;border:2px solid #b6e5d2;border-radius:18px;padding:10px 14px;margin:12px 0 0 auto;max-width:85%;font-weight:800;text-align:right;color:#357a66}
+#studyBody .npc-tip{font-size:13px;color:#806b91;text-align:center;margin:14px 0 0}
+@media(max-width:530px){#studyBody .npc-hello{padding:12px}#studyBody .npc-chat{grid-template-columns:110px minmax(0,1fr);gap:8px}#studyBody .npc-speech{padding:11px}#studyBody .npc-speech .npc-ko{font-size:12px}#studyBody .npc-portrait{width:110px}#studyBody .npc-actions button{flex:1 1 auto;font-size:13px}#studyBody .npc-reply{max-width:100%}}
