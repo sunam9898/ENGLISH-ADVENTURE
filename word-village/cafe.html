@@ -89,7 +89,7 @@ body{background:linear-gradient(145deg,#fce6f6,#f4ebff)!important}
 <script src="items.js"></script>
 <script>
 'use strict';
-let cat='가구',chosen=1,placed=[{"id": 1000, "name": "\uac00\uad6c_02.png", "x": 24, "y": 63}, {"id": 1001, "name": "\uac00\uad6c_10.png", "x": 16, "y": 76}, {"id": 1002, "name": "\uac00\uad6c_09.png", "x": 35, "y": 78}, {"id": 1003, "name": "\uac00\uad6c_03.png", "x": 63, "y": 66}, {"id": 1004, "name": "\uac00\uad6c_11.png", "x": 76, "y": 80}, {"id": 1005, "name": "\uac00\uad6c_17.png", "x": 12, "y": 51}, {"id": 1006, "name": "\uc18c\ud488_01.png", "x": 81, "y": 51}, {"id": 1007, "name": "\uc18c\ud488_03.png", "x": 89, "y": 55}, {"id": 1008, "name": "\uc18c\ud488_11.png", "x": 8, "y": 74}, {"id": 1009, "name": "\uc18c\ud488_14.png", "x": 91, "y": 77}, {"id": 1010, "name": "\uc18c\ud488_17.png", "x": 60, "y": 43}, {"id": 1011, "name": "\uc7a5\uc2dd_02.png", "x": 50, "y": 29}, {"id": 1012, "name": "\uc7a5\uc2dd_04.png", "x": 70, "y": 28}, {"id": 1013, "name": "\uc7a5\uc2dd_06.png", "x": 94, "y": 37}, {"id": 1014, "name": "\uc2dd\uc74c\ub8cc_05.png", "x": 27, "y": 64}, {"id": 1015, "name": "\uc2dd\uc74c\ub8cc_07.png", "x": 64, "y": 66}],past=[],future=[],selected=null,pikiPos={x:48,y:66};
+let cat='가구',chosen=1,placed=[],past=[],future=[],selected=null,pikiPos={x:48,y:66};
 const VILLAGE_KEY='speaky_word_village_v1',MAIN_KEY='speaky12_v1',OWNED_KEY='speaky_cafe_owned_v1';
 let unlockedRare=[],sharedPoints=0,owned={};
 function readJSON(key){try{return JSON.parse(localStorage.getItem(key)||'{}')||{}}catch{return {}}}
