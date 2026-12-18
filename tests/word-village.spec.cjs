@@ -1,4 +1,4 @@
-const { test, expect } = require('@playwright/test');
+const { test, expect, chromium, webkit } = require('@playwright/test');
 const devices=[
  {name:'desktop',viewport:{width:1440,height:900},browserName:'chromium'},
  {name:'chromebook',viewport:{width:1366,height:768},browserName:'chromium'},
@@ -8,10 +8,10 @@ const devices=[
 ];
 for(const d of devices){
  test.describe(d.name,()=>{
-  test.use({viewport:d.viewport,browserName:d.browserName,isMobile:!!d.isMobile,hasTouch:!!d.hasTouch});
-  test('map, 10 cafe labels, walking, and cafe entry',async({page})=>{
+  
+  test('map, 10 cafe labels, walking, and cafe entry',async()=>{\n   const browser=await (d.browserName==='webkit'?webkit:chromium).launch();\n   const context=await browser.newContext({viewport:d.viewport,isMobile:!!d.isMobile,hasTouch:!!d.hasTouch});\n   const page=await context.newPage();
    const errors=[];page.on('pageerror',e=>errors.push(e.message));
-   await page.goto('/word-village/index.html?embed=1',{waitUntil:'domcontentloaded'});
+   await page.goto('http://127.0.0.1:8765/word-village/index.html?embed=1',{waitUntil:'domcontentloaded'});
    await expect(page.locator('#mapViewport')).toBeVisible();
    await expect(page.locator('#mapPins .cafe-label')).toHaveCount(10);
    await expect(page.locator('#mapPins .cafe-label').first()).toBeVisible();
@@ -26,7 +26,7 @@ for(const d of devices){
    await page.locator('#mapPins .cafe-label').first().click();
    await expect(page.locator('#study')).toBeVisible();
    await expect(page.locator('#studyCafe')).not.toBeEmpty();
-   expect(errors).toEqual([]);
+   expect(errors).toEqual([]);\n   await browser.close();
   });
  });
 }
