@@ -1,0 +1,27 @@
+name: SPEAKY responsive Word Village smoke tests
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'word-village/**'
+      - 'tests/word-village.spec.cjs'
+      - '.github/workflows/word-village-smoke.yml'
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install browser test runner
+        run: |
+          npm install --no-save @playwright/test@1.58.2
+          npx playwright install --with-deps chromium webkit
+      - name: Start static app
+        run: python3 -m http.server 8765 --bind 127.0.0.1 > /tmp/speaky-http.log 2>&1 &
+      - name: Run desktop Chromebook tablet Android iPhone smoke tests
+        run: npx playwright test tests/word-village.spec.cjs --reporter=line
+        env:
+          PLAYWRIGHT_BASE_URL: http://127.0.0.1:8765
