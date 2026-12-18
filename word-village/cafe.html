@@ -84,6 +84,17 @@ body{background:linear-gradient(145deg,#fce6f6,#f4ebff)!important}
 .item{border-radius:16px!important}
 .item button,.toolbar button{border-radius:14px!important}
 .tabs button.active{background:linear-gradient(120deg,#b38aeb,#9068d5)!important;color:#fff!important}
+</style><style>
+.bottom{min-height:95px!important;align-items:stretch!important;background:#fff;border:3px solid #b48be6;border-radius:20px;padding:9px 13px!important;box-shadow:0 4px 16px #a47ac433}
+.piki-choice{width:100%;display:flex!important;gap:9px!important;flex-wrap:wrap;justify-content:center}
+.piki-choice .pick-label{font-size:17px;font-weight:950;color:#7540aa;align-self:center;margin-right:8px}
+.piki-choice button{display:flex;align-items:center;gap:7px;padding:5px 12px!important;font-size:14px!important;border:3px solid #dfc7f4;border-radius:16px;background:#fff;min-height:64px;box-shadow:0 3px 0 #d7c2e7}
+.piki-choice button img{width:39px;height:48px;object-fit:contain}
+.piki-choice button.active{background:#8e59d0;color:#fff;border-color:#6335a8;transform:translateY(-2px);box-shadow:0 5px 0 #593394}
+.piki-choice button:focus-visible{outline:4px solid #ffbd57}
+.bottom-note{display:none}
+@media(max-width:760px){.bottom{min-height:85px!important;padding:5px!important}.piki-choice{gap:4px!important}.piki-choice .pick-label{width:100%;font-size:12px;text-align:center}.piki-choice button{min-height:44px;padding:2px 6px!important;font-size:11px!important;gap:3px}.piki-choice button img{width:25px;height:34px}}
+@media(max-width:380px){.piki-choice button{padding:2px 4px!important}}
 </style></head><body>
 <div class="app">
 <header class="top"><div><div class="brand">🐰 SPEAKY WORLD · 피키카페</div><div class="sub">아이템 72종 · 기본으로 꾸며진 카페 · 방향키로 움직이는 피키</div></div>
@@ -95,7 +106,7 @@ body{background:linear-gradient(145deg,#fce6f6,#f4ebff)!important}
 <div class="scene-hint">🐰 피키 이동: 키보드 방향키 ↑ ↓ ← → 또는 WASD · 마우스로 드래그</div>
 <div class="dpad"><button data-move="up" aria-label="위로 이동">▲</button><button data-move="left" aria-label="왼쪽 이동">◀</button><button data-move="down" aria-label="아래로 이동">▼</button><button data-move="right" aria-label="오른쪽 이동">▶</button></div></section>
 <aside class="shop"><div class="shop-head">🛍 꾸미기 상점 <span style="font-size:11px;color:#a28aaf">· 여러 개 배치 가능</span></div><div id="shopBalance" role="status" style="font-weight:900;color:#8752ac;padding:7px 10px">🪙 보유 포인트 확인 중</div><div class="tabs" id="tabs"></div><div class="cards" id="cards"></div></aside></div>
-<footer class="bottom"><div class="piki-choice">피키 <button onclick="setPiki(1)" id="pikiBtn1">A</button><button onclick="setPiki(2)" id="pikiBtn2">B</button><button onclick="setPiki(3)" id="pikiBtn3">C</button></div><span class="bottom-note" id="status" role="status">아이템을 선택한 뒤 삭제하거나 방향키로 피키를 움직여 보세요.</span></footer>
+<footer class="bottom"><div class="piki-choice"><span class="pick-label">✨ 함께할 피키를 선택하세요! 👇</span><button onclick="setPiki(1)" id="pikiBtn1"><img src="assets/piki_option_1.png" alt="">A 피키</button><button onclick="setPiki(2)" id="pikiBtn2"><img src="assets/piki_option_2.png" alt="">B 피키</button><button onclick="setPiki(3)" id="pikiBtn3"><img src="assets/piki_option_3.png" alt="">C 피키</button><button onclick="setPiki(4)" id="pikiBtn4"><img src="assets/piki_boy_d.svg" alt="">D 남자 피키</button><button onclick="setPiki(5)" id="pikiBtn5"><img src="assets/piki_boy_e.svg" alt="">E 남자 피키</button></div><span class="bottom-note" id="status" role="status">아이템을 선택한 뒤 삭제하거나 방향키로 피키를 움직여 보세요.</span></footer>
 </div>
 <script src="items.js"></script>
 <script>
@@ -154,14 +165,14 @@ function snapshot(){past.push(state());if(past.length>80)past.shift();future=[]}
 function restore(s){const v=JSON.parse(s);placed=v.placed||[];pikiPos=v.pikiPos||{x:48,y:66};chosen=v.chosen||1;selected=null;drawPiki();render();renderShop();updatePikiButtons();save()}
 function undo(){if(!past.length)return;future.push(state());restore(past.pop());setStatus('되돌렸어요')}
 function redo(){if(!future.length)return;past.push(state());restore(future.pop());setStatus('다시 적용했어요')}
-function updatePikiButtons(){for(let i=1;i<=3;i++)document.getElementById('pikiBtn'+i).classList.toggle('active',i===chosen)}
+function updatePikiButtons(){for(let i=1;i<=5;i++){const b=document.getElementById('pikiBtn'+i);b.classList.toggle('active',i===chosen);b.setAttribute('aria-pressed',String(i===chosen))}}
 let pikiMoveTimer;
 function highlightPiki(){
  piki.classList.add('is-moving');
  clearTimeout(pikiMoveTimer);
  pikiMoveTimer=setTimeout(()=>piki.classList.remove('is-moving'),220);
 }
-function drawPiki(){const src='assets/piki_option_'+chosen+'.png';if(!piki.getAttribute('src')?.endsWith(src))piki.src=src;piki.style.left=pikiPos.x+'%';piki.style.top=pikiPos.y+'%';const label=document.getElementById('pikiMoveLabel');if(label){label.style.left=pikiPos.x+'%';label.style.top=pikiPos.y+'%'}}
+function drawPiki(){const src=chosen===4?'assets/piki_boy_d.svg':chosen===5?'assets/piki_boy_e.svg':'assets/piki_option_'+chosen+'.png';if(!piki.getAttribute('src')?.endsWith(src))piki.src=src;piki.style.left=pikiPos.x+'%';piki.style.top=pikiPos.y+'%';const label=document.getElementById('pikiMoveLabel');if(label){label.style.left=pikiPos.x+'%';label.style.top=pikiPos.y+'%'}}
 function setPiki(n){if(chosen!==n){snapshot();chosen=n;drawPiki();updatePikiButtons();save()}}
 function movePiki(dx,dy){pikiPos.x=clamp(pikiPos.x+dx,7,93);pikiPos.y=clamp(pikiPos.y+dy,19,89);drawPiki();highlightPiki();save()}
 function refreshEconomyValues(){
