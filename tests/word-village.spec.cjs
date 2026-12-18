@@ -18,6 +18,7 @@ for(const d of devices){
     if(i>0)await page.locator('[data-view="village"]').first().click();
     await page.locator('#mapPins .cafe-label').nth(i).click();
     await expect(page.locator('#studyBody .npc-hello')).toBeVisible();
+    await expect.poll(async()=>page.locator('#studyBody img.npc-art').evaluate(img=>img.complete&&img.naturalWidth>0),{timeout:15000}).toBe(true);
     await expect(page.locator('#studyBody .npc-speech .npc-en')).toContainText('Piki');
     await page.locator('#studyBody [data-npc-reply]').first().click();
     await expect(page.locator('#studyBody .npc-reply')).toBeVisible();
