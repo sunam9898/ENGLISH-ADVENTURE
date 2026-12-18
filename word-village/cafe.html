@@ -96,7 +96,9 @@ function readJSON(key){try{return JSON.parse(localStorage.getItem(key)||'{}')||{
 function refreshEconomy(){
  const village=readJSON(VILLAGE_KEY),main=readJSON(MAIN_KEY);
  unlockedRare=(village.affinity||[]).map((v,i)=>Number(v)>=30?i+1:null).filter(Boolean);
- sharedPoints=Math.max(0,Number(village.points)||0)+Math.max(0,Number(main.points)||0);
+ sharedPoints=typeof window.parent.speakyCafeBalance==='function'
+  ? window.parent.speakyCafeBalance()
+  : Math.max(0,Number(village.points)||0)+Math.max(0,Number(main.points)||0);
  try{owned=readJSON(OWNED_KEY)}catch{owned={}}
  if(typeof renderShop==='function')renderShop();
 }
@@ -132,7 +134,9 @@ function movePiki(dx,dy){pikiPos.x=clamp(pikiPos.x+dx,7,93);pikiPos.y=clamp(piki
 function refreshEconomyValues(){
  const village=readJSON(VILLAGE_KEY),main=readJSON(MAIN_KEY);
  unlockedRare=(village.affinity||[]).map((v,i)=>Number(v)>=30?i+1:null).filter(Boolean);
- sharedPoints=Math.max(0,Number(village.points)||0)+Math.max(0,Number(main.points)||0);
+ sharedPoints=typeof window.parent.speakyCafeBalance==='function'
+  ? window.parent.speakyCafeBalance()
+  : Math.max(0,Number(village.points)||0)+Math.max(0,Number(main.points)||0);
  owned=readJSON(OWNED_KEY);
 }
 function renderShop(){
