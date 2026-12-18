@@ -15,6 +15,7 @@ for(const d of devices){
    page.on('pageerror',e=>errors.push(e.message));
    await page.goto('http://127.0.0.1:8765/word-village/index.html?embed=1',{waitUntil:'domcontentloaded'});
    for(let i=0;i<10;i++){
+    if(i>0)await page.locator('[data-view="village"]').first().click();
     await page.locator('#mapPins .cafe-label').nth(i).click();
     await expect(page.locator('#studyBody .npc-hello')).toBeVisible();
     await expect(page.locator('#studyBody .npc-speech .npc-en')).toContainText('Piki');
@@ -24,6 +25,7 @@ for(const d of devices){
     await expect(page.locator('#studyBody #count')).toHaveCount(0);
     await expect(page.locator('#studyBody')).toContainText('오늘의 학습');
    }
+   await page.locator('[data-view="village"]').first().click();
    await page.locator('#mapPins .cafe-label').first().click();
    await expect(page.locator('#studyBody .npc-speech .npc-en')).toContainText('Welcome back');
    expect(errors).toEqual([]);
