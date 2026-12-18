@@ -90,34 +90,91 @@ body{background:linear-gradient(145deg,#fce6f6,#f4ebff)!important}
 <script>
 'use strict';
 let cat='가구',chosen=1,placed=[{"id": 1000, "name": "\uac00\uad6c_02.png", "x": 24, "y": 63}, {"id": 1001, "name": "\uac00\uad6c_10.png", "x": 16, "y": 76}, {"id": 1002, "name": "\uac00\uad6c_09.png", "x": 35, "y": 78}, {"id": 1003, "name": "\uac00\uad6c_03.png", "x": 63, "y": 66}, {"id": 1004, "name": "\uac00\uad6c_11.png", "x": 76, "y": 80}, {"id": 1005, "name": "\uac00\uad6c_17.png", "x": 12, "y": 51}, {"id": 1006, "name": "\uc18c\ud488_01.png", "x": 81, "y": 51}, {"id": 1007, "name": "\uc18c\ud488_03.png", "x": 89, "y": 55}, {"id": 1008, "name": "\uc18c\ud488_11.png", "x": 8, "y": 74}, {"id": 1009, "name": "\uc18c\ud488_14.png", "x": 91, "y": 77}, {"id": 1010, "name": "\uc18c\ud488_17.png", "x": 60, "y": 43}, {"id": 1011, "name": "\uc7a5\uc2dd_02.png", "x": 50, "y": 29}, {"id": 1012, "name": "\uc7a5\uc2dd_04.png", "x": 70, "y": 28}, {"id": 1013, "name": "\uc7a5\uc2dd_06.png", "x": 94, "y": 37}, {"id": 1014, "name": "\uc2dd\uc74c\ub8cc_05.png", "x": 27, "y": 64}, {"id": 1015, "name": "\uc2dd\uc74c\ub8cc_07.png", "x": 64, "y": 66}],past=[],future=[],selected=null,pikiPos={x:48,y:66};
-let unlockedRare=[];let sharedPoints=0;window.addEventListener('message',e=>{if(e.origin!==location.origin && e.origin!=='null')return;if(e.data?.type==='speaky-sync'){unlockedRare=e.data.unlocked||[];sharedPoints=e.data.points||0;renderShop()}});window.parent.postMessage({type:'speaky-request'},'*');const cafe=document.getElementById('cafe'),piki=document.getElementById('piki'),statusEl=document.getElementById('status');
+const VILLAGE_KEY='speaky_word_village_v1',MAIN_KEY='speaky12_v1',OWNED_KEY='speaky_cafe_owned_v1';
+let unlockedRare=[],sharedPoints=0,owned={};
+function readJSON(key){try{return JSON.parse(localStorage.getItem(key)||'{}')||{}}catch{return {}}}
+function refreshEconomy(){
+ const village=readJSON(VILLAGE_KEY),main=readJSON(MAIN_KEY);
+ unlockedRare=(village.affinity||[]).map((v,i)=>Number(v)>=30?i+1:null).filter(Boolean);
+ sharedPoints=Math.max(0,Number(village.points)||0)+Math.max(0,Number(main.points)||0);
+ try{owned=readJSON(OWNED_KEY)}catch{owned={}}
+ if(typeof renderShop==='function')renderShop();
+}
+function purchase(item){
+ const village=readJSON(VILLAGE_KEY),main=readJSON(MAIN_KEY),price=Math.max(0,Number(item.price)||0);
+ const vp=Math.max(0,Number(village.points)||0),mp=Math.max(0,Number(main.points)||0);
+ if(vp+mp<price){setStatus('포인트가 부족해요! 필요한 포인트: '+price+'P · 보유: '+(vp+mp)+'P');return false}
+ let remaining=price;
+ const spendVillage=Math.min(vp,remaining);village.points=vp-spendVillage;remaining-=spendVillage;
+ main.points=mp-remaining;
+ try{
+  localStorage.setItem(VILLAGE_KEY,JSON.stringify(village));
+  localStorage.setItem(MAIN_KEY,JSON.stringify(main));
+  owned[item.name]=(Number(owned[item.name])||0)+1;
+  localStorage.setItem(OWNED_KEY,JSON.stringify(owned));
+ }catch(e){setStatus('구매 저장에 실패했어요. 저장소를 확인해 주세요.');return false}
+ refreshEconomy();
+ window.parent.postMessage({type:'speaky-points-changed'},location.origin);
+ setStatus(item.label+' 구매 완료! '+price+'P 사용했어요.');
+ return true;
+}
+window.addEventListener('message',e=>{if(e.origin!==location.origin)return;if(['speaky-sync','speaky-refresh'].includes(e.data?.type))refreshEconomy()});
+window.addEventListener('storage',e=>{if([VILLAGE_KEY,MAIN_KEY,OWNED_KEY].includes(e.key))refreshEconomy()});
+const cafe=document.getElementById('cafe'),piki=document.getElementById('piki'),statusEl=document.getElementById('status');
 const clamp=(v,min,max)=>Math.max(min,Math.min(max,v));
 function setStatus(s){statusEl.textContent=s}
 function state(){return JSON.stringify({placed,pikiPos,chosen})}
 function save(){try{localStorage.setItem('speaky_cafe_clean_v4',state())}catch(e){setStatus('이 브라우저에서 저장할 수 없습니다.')}}
 function snapshot(){past.push(state());if(past.length>80)past.shift();future=[]}
-function restore(s){const v=JSON.parse(s);placed=v.placed||[];pikiPos=v.pikiPos||{x:48,y:66};chosen=v.chosen||1;selected=null;drawPiki();render();updatePikiButtons();save()}
+function restore(s){const v=JSON.parse(s);placed=v.placed||[];pikiPos=v.pikiPos||{x:48,y:66};chosen=v.chosen||1;selected=null;drawPiki();render();renderShop();updatePikiButtons();save()}
 function undo(){if(!past.length)return;future.push(state());restore(past.pop());setStatus('되돌렸어요')}
 function redo(){if(!future.length)return;past.push(state());restore(future.pop());setStatus('다시 적용했어요')}
 function updatePikiButtons(){for(let i=1;i<=3;i++)document.getElementById('pikiBtn'+i).classList.toggle('active',i===chosen)}
 function drawPiki(){piki.src='assets/piki_option_'+chosen+'.png';piki.style.left=pikiPos.x+'%';piki.style.top=pikiPos.y+'%'}
 function setPiki(n){if(chosen!==n){snapshot();chosen=n;drawPiki();updatePikiButtons();save()}}
 function movePiki(dx,dy){pikiPos.x=clamp(pikiPos.x+dx,7,93);pikiPos.y=clamp(pikiPos.y+dy,19,89);drawPiki();save()}
-function renderShop(){document.getElementById('tabs').innerHTML=['가구','소품','장식','식음료','레어'].map(c=>`<button class="${c===cat?'active':''}" onclick="cat='${c}';renderShop()">${c}</button>`).join('');
-document.getElementById('cards').innerHTML=items.filter(i=>i.category===cat).map(i=>`<div class="item"><img loading="lazy" src="assets/${i.name}" alt=""><div class="name">${i.label}</div><button ${i.rare&&!unlockedRare.includes(i.cafe)?"disabled":""} onclick="add('${i.name}')">${i.rare&&!unlockedRare.includes(i.cafe)?"🔒 친밀도 필요":"＋ 배치"}</button></div>`).join('')}
-function add(name){const item=items.find(i=>i.name===name);if(item?.rare&&!unlockedRare.includes(item.cafe)){setStatus("워드빌리지에서 친밀도를 올려 잠금을 해제해 주세요.");return}snapshot();placed.push({id:Date.now()+Math.random(),name,x:24+Math.random()*40,y:45+Math.random()*24});selected=placed[placed.length-1].id;save();render();setStatus(name.startsWith('레어_')?'레어 아이템 배치 미리보기입니다. 실제 획득 조건은 워드빌리지 연동 시 적용됩니다.':'아이템을 배치했어요. 드래그로 옮겨보세요.')}
+function renderShop(){
+ refreshEconomyValues();
+ document.getElementById('tabs').innerHTML=['가구','소품','장식','식음료','레어'].map(c=>`<button class="${c===cat?'active':''}" onclick="cat='${c}';renderShop()">${c}</button>`).join('');
+ document.getElementById('cards').innerHTML=items.filter(i=>i.category===cat).map(i=>{
+ const locked=i.rare&&!unlockedRare.includes(i.cafe);
+ const ownedCount=Number(owned[i.name])||0;
+ const canPlace=i.rare?!locked:ownedCount>placed.filter(p=>p.name===i.name).length;
+ const label=locked?'🔒 친밀도 30 필요':canPlace?'＋ 배치':i.rare?'🔒 친밀도 필요':`🪙 ${i.price}P 구매`;
+ return `<div class="item"><img loading="lazy" src="assets/${i.name}" alt=""><div class="name">${i.label}</div><small>${i.rare?'레어 · 친밀도 해금':`가격 ${i.price}P · 보유 ${ownedCount}개`}</small><button ${locked?'disabled':''} onclick="add('${i.name}')">${label}</button></div>`
+ }).join('');
+}
+function refreshEconomyValues(){
+ const village=readJSON(VILLAGE_KEY),main=readJSON(MAIN_KEY);
+ unlockedRare=(village.affinity||[]).map((v,i)=>Number(v)>=30?i+1:null).filter(Boolean);
+ sharedPoints=Math.max(0,Number(village.points)||0)+Math.max(0,Number(main.points)||0);
+ owned=readJSON(OWNED_KEY);
+}
+function add(name){
+ const item=items.find(i=>i.name===name);if(!item)return;
+ refreshEconomyValues();
+ if(item.rare&&!unlockedRare.includes(item.cafe)){setStatus('워드빌리지에서 해당 카페 친밀도 30점을 달성하면 사용할 수 있어요.');return}
+ if(!item.rare){
+  const used=placed.filter(p=>p.name===name).length;
+  if(used>=(Number(owned[name])||0)&&!purchase(item))return;
+ }
+ snapshot();placed.push({id:Date.now()+Math.random(),name,x:24+Math.random()*40,y:45+Math.random()*24});
+ selected=placed[placed.length-1].id;save();render();renderShop();
+ setStatus(item.rare?'워드빌리지에서 획득한 레어 아이템을 배치했어요.':'구매한 아이템을 배치했어요. 드래그로 옮겨보세요.')
+}
 function render(){cafe.querySelectorAll('.place').forEach(e=>e.remove());placed.forEach(p=>{const img=document.createElement('img');img.src='assets/'+p.name;img.alt='배치한 아이템';img.draggable=false;img.className='place'+(selected===p.id?' selected':'');img.style.left=p.x+'%';img.style.top=p.y+'%';
 img.onpointerdown=e=>{e.preventDefault();e.stopPropagation();selected=p.id;renderSelection();const start={x:e.clientX,y:e.clientY,px:p.x,py:p.y};let moved=false;img.setPointerCapture(e.pointerId);
 img.onpointermove=ev=>{if(!img.hasPointerCapture(ev.pointerId))return;const r=cafe.getBoundingClientRect();const dx=(ev.clientX-start.x)/r.width*100,dy=(ev.clientY-start.y)/r.height*100;if(Math.abs(dx)+Math.abs(dy)>.5&&!moved){snapshot();moved=true}p.x=clamp(start.px+dx,0,90);p.y=clamp(start.py+dy,5,83);img.style.left=p.x+'%';img.style.top=p.y+'%'};
 img.onpointerup=()=>{img.onpointermove=null;if(moved){save();setStatus('위치를 옮겼어요')}renderSelection()};img.onpointercancel=img.onpointerup};
 cafe.appendChild(img)})}
 function renderSelection(){cafe.querySelectorAll('.place').forEach((el,i)=>el.classList.toggle('selected',placed[i]?.id===selected))}
-function removeSelected(){if(selected===null){setStatus('삭제할 아이템을 먼저 선택해 주세요');return}snapshot();placed=placed.filter(p=>p.id!==selected);selected=null;save();render();setStatus('선택한 아이템을 삭제했어요')}
+function removeSelected(){if(selected===null){setStatus('삭제할 아이템을 먼저 선택해 주세요');return}snapshot();placed=placed.filter(p=>p.id!==selected);selected=null;save();render();renderShop();setStatus('선택한 아이템을 삭제했어요')}
 document.addEventListener('keydown',e=>{const target=e.target;if(target&&['INPUT','TEXTAREA','SELECT'].includes(target.tagName))return;const keys={ArrowUp:[0,-2.6],ArrowDown:[0,2.6],ArrowLeft:[-2.6,0],ArrowRight:[2.6,0],w:[0,-2.6],s:[0,2.6],a:[-2.6,0],d:[2.6,0]};const d=keys[e.key]||keys[e.key.toLowerCase?.()];if(d){e.preventDefault();movePiki(...d)}else if((e.key==='Delete'||e.key==='Backspace')&&selected!==null){e.preventDefault();removeSelected()}});
 document.querySelectorAll('[data-move]').forEach(b=>{let interval;const dirs={up:[0,-2.6],down:[0,2.6],left:[-2.6,0],right:[2.6,0]};const stop=()=>{clearInterval(interval);interval=null};b.addEventListener('pointerdown',e=>{e.preventDefault();b.setPointerCapture(e.pointerId);const d=dirs[b.dataset.move];snapshot();movePiki(...d);stop();interval=setInterval(()=>movePiki(...d),95)});b.addEventListener('pointerup',stop);b.addEventListener('pointercancel',stop);b.addEventListener('lostpointercapture',stop)});
 let dragPiki=null;piki.addEventListener('pointerdown',e=>{e.preventDefault();e.stopPropagation();piki.setPointerCapture(e.pointerId);dragPiki={x:e.clientX,y:e.clientY,px:pikiPos.x,py:pikiPos.y,moved:false}});
 piki.addEventListener('pointermove',e=>{if(!dragPiki||!piki.hasPointerCapture(e.pointerId))return;const r=cafe.getBoundingClientRect(),dx=(e.clientX-dragPiki.x)/r.width*100,dy=(e.clientY-dragPiki.y)/r.height*100;if(!dragPiki.moved&&Math.abs(dx)+Math.abs(dy)>1){snapshot();dragPiki.moved=true}pikiPos.x=clamp(dragPiki.px+dx,7,93);pikiPos.y=clamp(dragPiki.py+dy,19,89);drawPiki()});
 piki.addEventListener('pointerup',()=>{dragPiki=null;save()});piki.addEventListener('pointercancel',()=>{dragPiki=null;save()});
-try{const raw=localStorage.getItem('speaky_cafe_clean_v4')||null;if(raw){const s=JSON.parse(raw);placed=(s.placed||[]).filter(p=>!p.name.startsWith('레어_')||unlockedRare.includes(Number(p.name.match(/\d+/)?.[0])));chosen=s.chosen||1;pikiPos=s.pikiPos||pikiPos}}catch(e){}
-drawPiki();updatePikiButtons();renderShop();render();
+refreshEconomyValues();
+try{const raw=localStorage.getItem('speaky_cafe_clean_v4')||null;if(raw){const s=JSON.parse(raw);placed=(s.placed||[]).filter(p=>{const item=items.find(i=>i.name===p.name);return item&&(item.rare?unlockedRare.includes(item.cafe):(Number(owned[p.name])||0)>0)});chosen=s.chosen||1;pikiPos=s.pikiPos||pikiPos}}catch(e){}
+drawPiki();updatePikiButtons();renderShop();render();save();
 </script></body></html>
