@@ -29,7 +29,8 @@ for(const d of devices){
    await page.locator('#mapPins .cafe-label').first().click();
    await expect(page.locator('#study')).toBeVisible();
    await expect(page.locator('#studyCafe')).not.toBeEmpty();
-   expect(errors).toEqual([]);\n   await browser.close();
+   expect(errors).toEqual([]);
+   await browser.close();
   });
  });
 }
