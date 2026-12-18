@@ -69,7 +69,7 @@ let pikiXY={x:760,y:682},nearCafe=-1,mapScale=1,mapOffset={x:0,y:0},moveKeys=new
 const mapViewport=byId('mapViewport'),mapWorld=byId('mapWorld');
 function mapBounds(){return {w:mapViewport.clientWidth,h:mapViewport.clientHeight}}
 function positionMap(){/* Map geometry uses percentages; no camera transform required. */}
-function updateMap(){pikiXY.x=Math.max(30,Math.min(MAP_W-20,pikiXY.x));pikiXY.y=Math.max(45,Math.min(MAP_H-20,pikiXY.y));byId('mapPiki').style.left=(pikiXY.x/MAP_W*100)+'%';byId('mapPiki').style.top=(pikiXY.y/MAP_H*100)+'%';let nearest=-1,best=Infinity;MAP_CAFES.forEach(([x,y],i)=>{let d=Math.hypot(x-pikiXY.x,y-pikiXY.y);if(d<best){best=d;nearest=i}});nearCafe=best<80?nearest:-1;byId('visitBtn').classList.toggle('hidden',nearCafe<0);let popup=byId('mapVisitPopup');popup.classList.toggle('hidden',nearCafe<0);if(nearCafe>=0){byId('mapVisitName').textContent=CAFES[nearCafe][1]+' 카페';let p=MAP_CAFES[nearCafe];popup.style.left=Math.max(12,Math.min(88,p[0]/MAP_W*100))+'%';popup.style.top=Math.max(9,Math.min(89,(p[1]+105)/MAP_H*100))+'%';}byId('mapHint').textContent=nearCafe>=0?`${CAFES[nearCafe][0]} ${CAFES[nearCafe][1]} 카페 앞이에요!`:'카페 근처로 이동해 보세요.';document.querySelectorAll('.map-pin').forEach((e,i)=>e.classList.toggle('near',i===nearCafe));positionMap();try{localStorage.setItem('speaky_piki_map_xy',JSON.stringify(pikiXY));localStorage.setItem('speaky_piki_map_rev',MAP_REV)}catch(e){}}
+function updateMap(){pikiXY.x=Math.max(30,Math.min(MAP_W-20,pikiXY.x));pikiXY.y=Math.max(45,Math.min(MAP_H-20,pikiXY.y));byId('mapPiki').style.left=(pikiXY.x/MAP_W*100)+'%';byId('mapPiki').style.top=(pikiXY.y/MAP_H*100)+'%';let nearest=-1,best=Infinity;MAP_CAFES.forEach(([x,y],i)=>{let d=Math.hypot(x-pikiXY.x,y-pikiXY.y);if(d<best){best=d;nearest=i}});nearCafe=best<105?nearest:-1;byId('visitBtn').classList.toggle('hidden',nearCafe<0);let popup=byId('mapVisitPopup');popup.classList.toggle('hidden',nearCafe<0);if(nearCafe>=0){byId('mapVisitName').textContent=CAFES[nearCafe][1]+' 카페';let p=MAP_CAFES[nearCafe];popup.style.left=Math.max(12,Math.min(88,p[0]/MAP_W*100))+'%';popup.style.top=Math.max(9,Math.min(89,(p[1]+105)/MAP_H*100))+'%';}byId('mapHint').textContent=nearCafe>=0?`${CAFES[nearCafe][0]} ${CAFES[nearCafe][1]} 카페 앞이에요!`:'카페 근처로 이동해 보세요.';document.querySelectorAll('.map-pin').forEach((e,i)=>e.classList.toggle('near',i===nearCafe));positionMap();try{localStorage.setItem('speaky_piki_map_xy',JSON.stringify(pikiXY));localStorage.setItem('speaky_piki_map_rev',MAP_REV)}catch(e){}}
 // Map coordinates are native 1536 × 1024 pixels. Every walking segment follows a visible beige pathway.
 const MAP_W=1536,MAP_H=1024,MAP_REV='walkway-3x2-v2';
 const WALK_PATHS=[
@@ -91,11 +91,33 @@ const WALK_PATHS=[
  [[1204,912],[1157,832],[1128,735],[1160,667]],
  [[891,939],[895,841],[900,750],[900,681]],
  [[214,884],[255,811],[328,720],[390,659]],
- [[477,609],[476,645],[500,677]]
+ [[477,609],[476,645],[500,677]],
+ [[390,659],[328,720],[255,811],[214,884]],
+ [[635,687],[581,747],[529,827],[490,942]],
+ [[760,682],[813,740],[867,817],[891,939]],
+ [[1040,681],[1101,748],[1157,832],[1204,912]]
 ];
 const WALK_SEGMENTS=WALK_PATHS.flatMap(path=>path.slice(1).map((b,i)=>[path[i],b]));
 function nearestWalkPoint(x,y){let best=null,d2=Infinity;for(const [a,b] of WALK_SEGMENTS){let vx=b[0]-a[0],vy=b[1]-a[1],l=vx*vx+vy*vy||1,t=Math.max(0,Math.min(1,((x-a[0])*vx+(y-a[1])*vy)/l)),px=a[0]+vx*t,py=a[1]+vy*t,dd=(px-x)**2+(py-y)**2;if(dd<d2){d2=dd;best={x:px,y:py,dist:Math.sqrt(dd)}}}return best}
-function walkConstrained(dx,dy){const old=nearestWalkPoint(pikiXY.x,pikiXY.y);if(!old)return;const p=nearestWalkPoint(old.x+dx,old.y+dy);if(!p||p.dist>13)return;pikiXY={x:p.x,y:p.y};updateMap()}
+function walkConstrained(dx,dy){
+ const old=nearestWalkPoint(pikiXY.x,pikiXY.y),mag=Math.hypot(dx,dy);if(!old||!mag)return;
+ const ux=dx/mag,uy=dy/mag;let best=null,score=-Infinity;
+ for(const [a,b] of WALK_SEGMENTS){
+  const vx=b[0]-a[0],vy=b[1]-a[1],len=Math.hypot(vx,vy);if(!len)continue;
+  const t=Math.max(0,Math.min(1,((old.x-a[0])*vx+(old.y-a[1])*vy)/(len*len)));
+  const px=a[0]+vx*t,py=a[1]+vy*t,dist=Math.hypot(px-old.x,py-old.y);
+  if(dist>22)continue;
+  const forward=(vx*ux+vy*uy)/len,sign=forward>=0?1:-1;
+  const nt=Math.max(0,Math.min(1,t+sign*Math.min(7,mag)/len));
+  const nx=a[0]+vx*nt,ny=a[1]+vy*nt;
+  const progress=(nx-old.x)*ux+(ny-old.y)*uy;
+  const value=progress-dist*.35;
+  if(progress>.15&&value>score){score=value;best={x:nx,y:ny,dist}}
+ }
+ if(!best)return;
+ if(best.dist>5){const p=nearestWalkPoint(old.x+ux*7,old.y+uy*7);if(p&&Math.hypot(p.x-old.x,p.y-old.y)>.2){pikiXY={x:p.x,y:p.y};updateMap()}return}
+ pikiXY={x:best.x,y:best.y};updateMap()
+}
 function visitNearby(){if(nearCafe>=0)openCafe(nearCafe)}
 function resetPiki(){pikiXY={x:760,y:682};updateMap()}
 function movePiki(dx,dy){walkConstrained(dx,dy)}
