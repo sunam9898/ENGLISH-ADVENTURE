@@ -39,3 +39,5 @@ for n in range(1,11):
     canvas.alpha_composite(art,((512-art.width)//2,(512-art.height)//2))
     canvas.save(path,optimize=True)
     print(path, im.size, "->", canvas.size, "art", art.size)
+
+# Trigger initial GitHub Actions asset repair.
