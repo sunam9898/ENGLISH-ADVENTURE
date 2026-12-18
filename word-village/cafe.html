@@ -133,35 +133,45 @@ function updatePikiButtons(){for(let i=1;i<=3;i++)document.getElementById('pikiB
 function drawPiki(){piki.src='assets/piki_option_'+chosen+'.png';piki.style.left=pikiPos.x+'%';piki.style.top=pikiPos.y+'%'}
 function setPiki(n){if(chosen!==n){snapshot();chosen=n;drawPiki();updatePikiButtons();save()}}
 function movePiki(dx,dy){pikiPos.x=clamp(pikiPos.x+dx,7,93);pikiPos.y=clamp(pikiPos.y+dy,19,89);drawPiki();save()}
-function renderShop(){
- refreshEconomyValues();
- document.getElementById('tabs').innerHTML=['가구','소품','장식','식음료','레어'].map(c=>`<button class="${c===cat?'active':''}" onclick="cat='${c}';renderShop()">${c}</button>`).join('');
- document.getElementById('cards').innerHTML=items.filter(i=>i.category===cat).map(i=>{
- const locked=i.rare&&!unlockedRare.includes(i.cafe);
- const ownedCount=Number(owned[i.name])||0;
- const canPlace=i.rare?!locked:ownedCount>placed.filter(p=>p.name===i.name).length;
- const label=locked?'🔒 친밀도 30 필요':canPlace?'＋ 배치':i.rare?'🔒 친밀도 필요':`🪙 ${i.price}P 구매`;
- return `<div class="item"><img loading="lazy" src="assets/${i.name}" alt=""><div class="name">${i.label}</div><small>${i.rare?'레어 · 친밀도 해금':`가격 ${i.price}P · 보유 ${ownedCount}개`}</small><button ${locked?'disabled':''} onclick="add('${i.name}')">${label}</button></div>`
- }).join('');
-}
 function refreshEconomyValues(){
  const village=readJSON(VILLAGE_KEY),main=readJSON(MAIN_KEY);
  unlockedRare=(village.affinity||[]).map((v,i)=>Number(v)>=30?i+1:null).filter(Boolean);
  sharedPoints=Math.max(0,Number(village.points)||0)+Math.max(0,Number(main.points)||0);
  owned=readJSON(OWNED_KEY);
 }
-function add(name){
+function renderShop(){
+ refreshEconomyValues();
+ const balance=document.getElementById('shopBalance');
+ if(balance)balance.textContent='🪙 보유 포인트 '+sharedPoints.toLocaleString()+'P';
+ document.getElementById('tabs').innerHTML=['가구','소품','장식','식음료','레어'].map(c=>`<button class="${c===cat?'active':''}" onclick="cat='${c}';renderShop()">${c}</button>`).join('');
+ document.getElementById('cards').innerHTML=items.filter(i=>i.category===cat).map(i=>{
+ const locked=i.rare&&!unlockedRare.includes(i.cafe);
+ const ownedCount=Number(owned[i.name])||0;
+ const used=placed.filter(p=>p.name===i.name).length;
+ const canPlace=i.rare?!locked:ownedCount>used;
+ const label=locked?'🔒 친밀도 30 필요':canPlace?'＋ 배치':i.rare?'＋ 배치':`🪙 ${i.price}P 구매하기`;
+ const action=canPlace?`placeItem('${i.name}')`:`buyItem('${i.name}')`;
+ return `<div class="item"><img loading="lazy" src="assets/${i.name}" alt=""><div class="name">${i.label}</div><small>${i.rare?(locked?'친밀도 30점 달성 시 해금':'✨ 획득 완료 · 무료 배치'):`가격 ${i.price}P · 보유 ${ownedCount}개 · 배치 ${used}개`}</small><button ${locked?'disabled':''} onclick="${action}">${label}</button></div>`;
+ }).join('');
+}
+function buyItem(name){
+ const item=items.find(i=>i.name===name);
+ if(!item||item.rare)return;
+ refreshEconomyValues();
+ if(!purchase(item))return;
+ renderShop();
+}
+function placeItem(name){
  const item=items.find(i=>i.name===name);if(!item)return;
  refreshEconomyValues();
- if(item.rare&&!unlockedRare.includes(item.cafe)){setStatus('워드빌리지에서 해당 카페 친밀도 30점을 달성하면 사용할 수 있어요.');return}
- if(!item.rare){
-  const used=placed.filter(p=>p.name===name).length;
-  if(used>=(Number(owned[name])||0)&&!purchase(item))return;
- }
- snapshot();placed.push({id:Date.now()+Math.random(),name,x:24+Math.random()*40,y:45+Math.random()*24});
+ if(item.rare&&!unlockedRare.includes(item.cafe)){setStatus('해당 카페의 친밀도 30점을 달성해야 해금돼요.');return}
+ if(!item.rare&&placed.filter(p=>p.name===name).length>=(Number(owned[name])||0)){setStatus('구매한 아이템이 없어요. 먼저 구매해 주세요.');renderShop();return}
+ snapshot();
+ placed.push({id:Date.now()+Math.random(),name,x:24+Math.random()*40,y:45+Math.random()*24});
  selected=placed[placed.length-1].id;save();render();renderShop();
- setStatus(item.rare?'워드빌리지에서 획득한 레어 아이템을 배치했어요.':'구매한 아이템을 배치했어요. 드래그로 옮겨보세요.')
+ setStatus(item.rare?'획득한 레어 아이템을 배치했어요.':'보유한 아이템을 배치했어요.')
 }
+function add(name){placeItem(name)}
 function render(){cafe.querySelectorAll('.place').forEach(e=>e.remove());placed.forEach(p=>{const img=document.createElement('img');img.src='assets/'+p.name;img.alt='배치한 아이템';img.draggable=false;img.className='place'+(selected===p.id?' selected':'');img.style.left=p.x+'%';img.style.top=p.y+'%';
 img.onpointerdown=e=>{e.preventDefault();e.stopPropagation();selected=p.id;renderSelection();const start={x:e.clientX,y:e.clientY,px:p.x,py:p.y};let moved=false;img.setPointerCapture(e.pointerId);
 img.onpointermove=ev=>{if(!img.hasPointerCapture(ev.pointerId))return;const r=cafe.getBoundingClientRect();const dx=(ev.clientX-start.x)/r.width*100,dy=(ev.clientY-start.y)/r.height*100;if(Math.abs(dx)+Math.abs(dy)>.5&&!moved){snapshot();moved=true}p.x=clamp(start.px+dx,0,90);p.y=clamp(start.py+dy,5,83);img.style.left=p.x+'%';img.style.top=p.y+'%'};
@@ -175,6 +185,6 @@ let dragPiki=null;piki.addEventListener('pointerdown',e=>{e.preventDefault();e.s
 piki.addEventListener('pointermove',e=>{if(!dragPiki||!piki.hasPointerCapture(e.pointerId))return;const r=cafe.getBoundingClientRect(),dx=(e.clientX-dragPiki.x)/r.width*100,dy=(e.clientY-dragPiki.y)/r.height*100;if(!dragPiki.moved&&Math.abs(dx)+Math.abs(dy)>1){snapshot();dragPiki.moved=true}pikiPos.x=clamp(dragPiki.px+dx,7,93);pikiPos.y=clamp(dragPiki.py+dy,19,89);drawPiki()});
 piki.addEventListener('pointerup',()=>{dragPiki=null;save()});piki.addEventListener('pointercancel',()=>{dragPiki=null;save()});
 refreshEconomyValues();
-try{const raw=localStorage.getItem('speaky_cafe_clean_v4')||null;if(raw){const s=JSON.parse(raw);placed=(s.placed||[]).filter(p=>{const item=items.find(i=>i.name===p.name);return item&&(item.rare?unlockedRare.includes(item.cafe):(Number(owned[p.name])||0)>0)});chosen=s.chosen||1;pikiPos=s.pikiPos||pikiPos}}catch(e){}
+try{const raw=localStorage.getItem('speaky_cafe_clean_v4')||null;if(raw){const s=JSON.parse(raw);const counts={};placed=(s.placed||[]).filter(p=>{const item=items.find(i=>i.name===p.name);if(!item)return false;if(item.rare)return unlockedRare.includes(item.cafe);counts[p.name]=(counts[p.name]||0)+1;return counts[p.name]<=(Number(owned[p.name])||0)});chosen=s.chosen||1;pikiPos=s.pikiPos||pikiPos}}catch(e){}
 drawPiki();updatePikiButtons();renderShop();render();save();
 </script></body></html>
