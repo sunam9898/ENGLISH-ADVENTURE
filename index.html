@@ -130,7 +130,13 @@ function syncCafe(){
  }
 }
 window.addEventListener('message',e=>{if(e.origin!==location.origin)return;if(e.data?.type==='speaky-points-changed'){stats();syncCafe()}if(e.data?.type==='speaky-request'){syncCafe()}});
-window.addEventListener('storage',e=>{if(['speaky12_v1','speaky_word_village_v1'].includes(e.key))stats()});
+window.addEventListener('storage',e=>{
+ if(!['speaky12_v1','speaky_word_village_v1'].includes(e.key))return;
+ if(e.key==='speaky12_v1'){
+  try{const latest=JSON.parse(e.newValue||'{}')||{};state.points=Math.max(0,Number(latest.points)||0)}catch{}
+ }
+ stats();
+});
 setInterval(()=>{if(document.visibilityState==='visible')stats()},2500);
 </script><script>
 (function(){'use strict';
