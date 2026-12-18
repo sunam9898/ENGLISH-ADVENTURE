@@ -135,6 +135,17 @@ body{background:linear-gradient(145deg,#fce6f6,#f4ebff)!important}
  .workspace{grid-template-columns:minmax(0,1fr) 400px!important}
  .cards{grid-template-columns:repeat(3,minmax(0,1fr))!important}
 }
+</style><style>
+/* Compact store cards: counts on artwork, price only on purchase button. */
+.item{display:flex;flex-direction:column;gap:5px}
+.item-art{position:relative;min-height:92px;display:grid;place-items:center;padding-bottom:25px}
+.item-art img{height:76px;max-width:100%;object-fit:contain}
+.item-counts{position:absolute;left:2px;right:2px;bottom:0;display:flex;justify-content:center;gap:3px;flex-wrap:wrap}
+.item-counts span{background:#fff;border:1px solid #ddc2e9;border-radius:999px;padding:3px 5px;font-size:11px;font-weight:850;color:#74438f;white-space:nowrap;box-shadow:0 1px 3px #6e478822}
+.item .name{font-size:12px;font-weight:800}
+.item button{margin-top:auto}
+.item .rare-note{font-size:10px;color:#855a9e}
+@media(max-width:760px){.item-art{min-height:70px;padding-bottom:24px}.item-art img{height:51px}.item-counts span{font-size:9px;padding:2px 3px}}
 </style></head><body>
 <div class="app">
 <header class="top"><div><div class="brand">🐰 SPEAKY WORLD · 피키카페</div></div>
@@ -237,7 +248,7 @@ function renderShop(){
  const canPlace=i.rare?!locked:ownedCount>used;
  const label=locked?'🔒 친밀도 30 필요':canPlace?'＋ 배치':i.rare?'＋ 배치':`🪙 ${i.price}P 구매하기`;
  const action=canPlace?`placeItem('${i.name}')`:`buyItem('${i.name}')`;
- return `<div class="item"><img loading="lazy" src="assets/${i.name}" alt=""><div class="name">${i.label}</div><small>${i.rare?(locked?'친밀도 30점 달성 시 해금':'✨ 획득 완료 · 무료 배치'):`가격 ${i.price}P · 보유 ${ownedCount}개 · 배치 ${used}개`}</small><button ${locked?'disabled':''} onclick="${action}">${label}</button></div>`;
+ return `<div class="item"><div class="item-art"><img loading="lazy" src="assets/${i.name}" alt=""><div class="item-counts"><span title="보유 수량">📦 보유 ${i.rare?(locked?0:1):ownedCount}</span><span title="카페에 배치한 수량">🏠 배치 ${used}</span></div></div><div class="name">${i.label}</div>${i.rare?`<small class="rare-note">${locked?'🔒 친밀도 30 필요':'✨ 무료 배치'}</small>`:''}<button ${locked?'disabled':''} onclick="${action}">${label}</button></div>`;
  }).join('');
 }
 function buyItem(name){
