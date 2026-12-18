@@ -64,6 +64,15 @@ button:hover{background:#f6eafa}button:focus-visible{outline:3px solid #a276ce}b
  .cards{grid-template-columns:repeat(3,1fr)}
  .scene{min-height:0}
 }
+
+/* Make the controllable Piki obvious without changing its artwork. */
+.piki{z-index:9!important;width:clamp(94px,10vw,138px)!important;max-height:29%!important;filter:drop-shadow(0 0 9px #fff) drop-shadow(0 0 13px #f5a1df) drop-shadow(0 7px 4px #73536d80)!important;animation:piki-idle 1.7s ease-in-out infinite alternate}
+.piki.is-moving{animation:piki-step .18s ease-in-out infinite alternate;filter:drop-shadow(0 0 11px #fff) drop-shadow(0 0 17px #a96bf5) drop-shadow(0 7px 5px #73536d80)!important}
+@keyframes piki-idle{from{transform:translate(-50%,-50%) scale(1)}to{transform:translate(-50%,-53%) scale(1.045)}}
+@keyframes piki-step{from{transform:translate(-50%,-50%) rotate(-3deg)}to{transform:translate(-50%,-54%) rotate(3deg)}}
+.piki-label{position:absolute;z-index:10;left:48%;top:66%;transform:translate(-50%,-190%);background:#fff8ffef;border:2px solid #dca5f3;border-radius:999px;padding:5px 11px;color:#74349b;font-size:13px;font-weight:900;white-space:nowrap;pointer-events:none;box-shadow:0 3px 9px #5b336b40}
+.scene-hint{font-weight:900!important;font-size:13px!important;color:#69308e!important;border:2px solid #d5b0ef!important}
+@media(prefers-reduced-motion:reduce){.piki,.piki.is-moving{animation:none}}
 </style><style>
 :root{--violet:#a77ae3}
 body{background:linear-gradient(145deg,#fce6f6,#f4ebff)!important}
@@ -81,7 +90,8 @@ body{background:linear-gradient(145deg,#fce6f6,#f4ebff)!important}
 <div class="workspace">
 <section class="scene" id="cafe" aria-label="피키카페 꾸미기 공간"><div class="scene-title">☕ Piki Café</div>
 <img class="piki" id="piki" src="assets/piki_option_1.png" alt="카페 안에서 움직이는 피키" draggable="false">
-<div class="scene-hint">⌨ 방향키 / WASD · 소품 드래그</div>
+<div class="piki-label" id="pikiMoveLabel">🐰 나를 움직여 봐! ↕ ↔</div>
+<div class="scene-hint">🐰 피키 이동: 키보드 방향키 ↑ ↓ ← → 또는 WASD · 마우스로 드래그</div>
 <div class="dpad"><button data-move="up" aria-label="위로 이동">▲</button><button data-move="left" aria-label="왼쪽 이동">◀</button><button data-move="down" aria-label="아래로 이동">▼</button><button data-move="right" aria-label="오른쪽 이동">▶</button></div></section>
 <aside class="shop"><div class="shop-head">🛍 꾸미기 상점 <span style="font-size:11px;color:#a28aaf">· 여러 개 배치 가능</span></div><div id="shopBalance" role="status" style="font-weight:900;color:#8752ac;padding:7px 10px">🪙 보유 포인트 확인 중</div><div class="tabs" id="tabs"></div><div class="cards" id="cards"></div></aside></div>
 <footer class="bottom"><div class="piki-choice">피키 <button onclick="setPiki(1)" id="pikiBtn1">A</button><button onclick="setPiki(2)" id="pikiBtn2">B</button><button onclick="setPiki(3)" id="pikiBtn3">C</button></div><span class="bottom-note" id="status" role="status">아이템을 선택한 뒤 삭제하거나 방향키로 피키를 움직여 보세요.</span></footer>
@@ -144,9 +154,17 @@ function restore(s){const v=JSON.parse(s);placed=v.placed||[];pikiPos=v.pikiPos|
 function undo(){if(!past.length)return;future.push(state());restore(past.pop());setStatus('되돌렸어요')}
 function redo(){if(!future.length)return;past.push(state());restore(future.pop());setStatus('다시 적용했어요')}
 function updatePikiButtons(){for(let i=1;i<=3;i++)document.getElementById('pikiBtn'+i).classList.toggle('active',i===chosen)}
-function drawPiki(){piki.src='assets/piki_option_'+chosen+'.png';piki.style.left=pikiPos.x+'%';piki.style.top=pikiPos.y+'%'}
+let pikiMoveTimer;
+function highlightPiki(){
+ piki.classList.add('is-moving');
+ const label=document.getElementById('pikiMoveLabel');
+ if(label)label.textContent='🐰 피키 이동 중!';
+ clearTimeout(pikiMoveTimer);
+ pikiMoveTimer=setTimeout(()=>{piki.classList.remove('is-moving');if(label)label.textContent='🐰 나를 움직여 봐! ↕ ↔'},420);
+}
+function drawPiki(){piki.src='assets/piki_option_'+chosen+'.png';piki.style.left=pikiPos.x+'%';piki.style.top=pikiPos.y+'%';const label=document.getElementById('pikiMoveLabel');if(label){label.style.left=pikiPos.x+'%';label.style.top=pikiPos.y+'%'}}
 function setPiki(n){if(chosen!==n){snapshot();chosen=n;drawPiki();updatePikiButtons();save()}}
-function movePiki(dx,dy){pikiPos.x=clamp(pikiPos.x+dx,7,93);pikiPos.y=clamp(pikiPos.y+dy,19,89);drawPiki();save()}
+function movePiki(dx,dy){pikiPos.x=clamp(pikiPos.x+dx,7,93);pikiPos.y=clamp(pikiPos.y+dy,19,89);drawPiki();highlightPiki();save()}
 function refreshEconomyValues(){
  const village=readJSON(VILLAGE_KEY),main=readJSON(MAIN_KEY);
  unlockedRare=(village.affinity||[]).map((v,i)=>Number(v)>=30?i+1:null).filter(Boolean);
@@ -195,6 +213,7 @@ img.onpointerup=()=>{img.onpointermove=null;if(moved){save();setStatus('위치�
 cafe.appendChild(img)})}
 function renderSelection(){cafe.querySelectorAll('.place').forEach((el,i)=>el.classList.toggle('selected',placed[i]?.id===selected))}
 function removeSelected(){if(selected===null){setStatus('삭제할 아이템을 먼저 선택해 주세요');return}snapshot();placed=placed.filter(p=>p.id!==selected);selected=null;save();render();renderShop();setStatus('선택한 아이템을 삭제했어요')}
+window.addEventListener('message',e=>{if(e.origin!==location.origin||e.data?.type!=='SPEAKY_CAFE_KEY'||!e.data.down)return;const dirs={ArrowUp:[0,-2.6],ArrowDown:[0,2.6],ArrowLeft:[-2.6,0],ArrowRight:[2.6,0],w:[0,-2.6],a:[-2.6,0],s:[0,2.6],d:[2.6,0]};const d=dirs[e.data.key]||dirs[String(e.data.key).toLowerCase()];if(d)movePiki(...d)});
 document.addEventListener('keydown',e=>{const target=e.target;if(target&&['INPUT','TEXTAREA','SELECT'].includes(target.tagName))return;const keys={ArrowUp:[0,-2.6],ArrowDown:[0,2.6],ArrowLeft:[-2.6,0],ArrowRight:[2.6,0],w:[0,-2.6],s:[0,2.6],a:[-2.6,0],d:[2.6,0]};const d=keys[e.key]||keys[e.key.toLowerCase?.()];if(d){e.preventDefault();movePiki(...d)}else if((e.key==='Delete'||e.key==='Backspace')&&selected!==null){e.preventDefault();removeSelected()}});
 document.querySelectorAll('[data-move]').forEach(b=>{let interval;const dirs={up:[0,-2.6],down:[0,2.6],left:[-2.6,0],right:[2.6,0]};const stop=()=>{clearInterval(interval);interval=null};b.addEventListener('pointerdown',e=>{e.preventDefault();b.setPointerCapture(e.pointerId);const d=dirs[b.dataset.move];snapshot();movePiki(...d);stop();interval=setInterval(()=>movePiki(...d),95)});b.addEventListener('pointerup',stop);b.addEventListener('pointercancel',stop);b.addEventListener('lostpointercapture',stop)});
 let dragPiki=null;piki.addEventListener('pointerdown',e=>{e.preventDefault();e.stopPropagation();piki.setPointerCapture(e.pointerId);dragPiki={x:e.clientX,y:e.clientY,px:pikiPos.x,py:pikiPos.y,moved:false}});
