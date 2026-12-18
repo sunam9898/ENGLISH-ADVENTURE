@@ -72,6 +72,8 @@ for(const d of devices){
    expect(await token.evaluate(el=>el.style.left)).not.toBe(before);
    await frame.locator('#mapPins .cafe-label').first().click();
    await expect(frame.locator('#study')).toBeVisible();
+   await expect(frame.locator('#studyBody .npc-hello')).toBeVisible();
+   await expect.poll(async()=>frame.locator('#studyBody img.npc-art').evaluate(img=>img.complete&&img.naturalWidth>0),{timeout:15000}).toBe(true);
    expect(errors).toEqual([]);
    await browser.close();
   });
