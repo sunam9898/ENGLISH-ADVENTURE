@@ -9,7 +9,10 @@ const devices=[
 for(const d of devices){
  test.describe(d.name,()=>{
   
-  test('map, 10 cafe labels, walking, and cafe entry',async()=>{\n   const browser=await (d.browserName==='webkit'?webkit:chromium).launch();\n   const context=await browser.newContext({viewport:d.viewport,isMobile:!!d.isMobile,hasTouch:!!d.hasTouch});\n   const page=await context.newPage();
+  test('map, 10 cafe labels, walking, and cafe entry',async()=>{
+   const browser=await (d.browserName==='webkit'?webkit:chromium).launch();
+   const context=await browser.newContext({viewport:d.viewport,isMobile:!!d.isMobile,hasTouch:!!d.hasTouch});
+   const page=await context.newPage();
    const errors=[];page.on('pageerror',e=>errors.push(e.message));
    await page.goto('http://127.0.0.1:8765/word-village/index.html?embed=1',{waitUntil:'domcontentloaded'});
    await expect(page.locator('#mapViewport')).toBeVisible();
