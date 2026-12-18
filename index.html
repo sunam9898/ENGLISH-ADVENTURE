@@ -22,6 +22,7 @@ body{background:radial-gradient(circle at 10% 4%,#fbe0f3,transparent 37%),linear
 .nav button:focus-visible{outline:3px solid #5e3096!important;outline-offset:2px!important}
 @media(max-width:650px){.top{padding:8px 12px!important}.nav{justify-content:flex-start!important;overflow-x:auto!important;flex-wrap:nowrap!important;scrollbar-width:thin!important;border-radius:14px!important;margin:5px 8px!important}.nav button{flex:0 0 auto!important;min-height:40px!important;padding:8px 12px!important;font-size:13px!important}}
 </style><style id="single-global-navigation-20261218">
+@media(min-width:901px){
 .compact-global-header{display:flex!important;align-items:center!important;justify-content:space-between!important;flex-wrap:nowrap!important;gap:clamp(4px,1vw,16px)!important;padding:8px 12px!important;margin-bottom:12px!important;background:linear-gradient(100deg,#e5d2ff,#f4e6ff)!important;border-radius:16px!important;border-bottom:0!important;min-height:64px!important}
 .compact-global-header .brand{display:flex!important;align-items:center!important;gap:6px!important;flex:0 0 auto!important;font-size:clamp(13px,1.65vw,25px)!important;letter-spacing:-.5px!important;white-space:nowrap!important}
 .compact-global-header .global-brand-piki{height:clamp(27px,3vw,43px)!important;width:clamp(27px,3vw,43px)!important;object-fit:contain!important}
@@ -31,26 +32,28 @@ body{background:radial-gradient(circle at 10% 4%,#fbe0f3,transparent 37%),linear
 .compact-global-header .nav button{flex:0 0 auto!important;padding:clamp(5px,.7vw,10px) clamp(4px,.9vw,14px)!important;border-radius:999px!important;font-size:clamp(10px,1.05vw,16px)!important;white-space:nowrap!important;border-bottom-width:2px!important}
 .compact-global-header .status{display:none!important}
 .compact-global-header .coins{flex:0 0 auto!important;border-radius:999px!important;padding:7px 12px!important;font-size:clamp(11px,1.2vw,17px)!important}
-@media(max-width:650px){.compact-global-header{gap:3px!important;padding:5px!important}.compact-global-header .brand{font-size:11px!important}.compact-global-header .global-brand-piki{height:24px!important;width:24px!important}.compact-global-header .nav button{font-size:10px!important;padding:5px 4px!important}.compact-global-header .coins{font-size:10px!important;padding:5px!important}}
+
+}
 </style><script defer src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.49.4/dist/umd/supabase.min.js"></script>
 <style>
 .speaky-authbar{display:flex;align-items:center;gap:7px;flex-wrap:wrap}.speaky-authbar button,.speaky-authpanel button{border:0;border-radius:12px;padding:9px 13px;background:#8254d3;color:white;font-weight:700;cursor:pointer}.speaky-authpanel{max-width:700px;margin:18px auto;padding:22px;border:1px solid #e6d8f4;border-radius:18px;background:#fff}.speaky-authpanel input{padding:11px;border:1px solid #d8c8e9;border-radius:9px;max-width:100%;width:220px;margin:4px}.speaky-authpanel table{width:100%;border-collapse:collapse}.speaky-authpanel td,.speaky-authpanel th{border-bottom:1px solid #eee;padding:8px;text-align:left}.speaky-authpanel .hint{color:#716781;font-size:13px}.speaky-authpanel .autherror{color:#bb2450}.speaky-authpanel button:disabled{opacity:.55}.speaky-authpanel .stat{display:inline-block;background:#f3ecff;padding:12px;margin:5px;border-radius:12px}
 </style><style id="speaky-responsive-header">
+
 /* Keep account controls separate from the navigation on narrow screens. */
 .compact-global-header .speaky-authbar{flex:0 0 auto;min-width:0;flex-wrap:nowrap}
 .compact-global-header #speakyAccountBtn{white-space:nowrap;min-height:40px;line-height:1.2}
 .compact-global-header #speakyAccountName{max-width:100px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:12px}
 @media(max-width:900px){
-.app header.top.compact-global-header{display:grid!important;grid-template-columns:minmax(0,1fr) auto auto;grid-template-areas:"brand account coins" "nav nav nav";gap:8px!important;padding:10px!important;align-items:center;min-width:0;max-width:100%;box-sizing:border-box}
+.app header.top.compact-global-header{display:grid!important;grid-template-columns:minmax(0,1fr) auto auto;grid-template-areas:"brand account coins" "nav nav nav";background:linear-gradient(100deg,#e5d2ff,#f4e6ff)!important;border-radius:16px!important;border:0!important;gap:8px!important;padding:10px!important;align-items:center;min-width:0;max-width:100%;box-sizing:border-box}
 .app header.compact-global-header .brand{grid-area:brand;justify-self:start;display:flex!important;align-items:center;gap:5px;min-width:0;white-space:nowrap;font-size:clamp(15px,4vw,23px)!important;letter-spacing:-.5px;line-height:1.15;margin:0!important;padding:0!important}
 .app header.compact-global-header .brand small{display:none!important}
 .app header.compact-global-header .global-brand-piki{width:30px!important;height:34px!important;object-fit:contain;flex:none;margin:0!important}
-.app header.compact-global-header .speaky-authbar{grid-area:account;justify-self:end;gap:4px}
+.app header.compact-global-header .speaky-authbar{grid-area:account;justify-self:end;gap:4px;max-width:none!important}
 .app header.compact-global-header #speakyAccountName{display:none}
-.app header.compact-global-header #speakyAccountBtn{font-size:12px;padding:8px 10px;min-height:40px;white-space:nowrap;word-break:keep-all}
+.app header.compact-global-header #speakyAccountBtn{font-size:12px!important;padding:8px 10px!important;min-height:40px;width:auto!important;max-width:none!important;white-space:nowrap!important;word-break:keep-all!important}
 .app header.compact-global-header .coins{grid-area:coins;justify-self:end;margin:0!important;padding:7px 8px!important;font-size:12px!important;white-space:nowrap}
 .app header.compact-global-header .status{display:none!important}
-.app header.compact-global-header #nav{grid-area:nav;display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px!important;width:100%!important;max-width:none!important;min-width:0!important;overflow:visible!important;margin:0!important;padding:4px!important;box-sizing:border-box}
+.app header.compact-global-header #nav{grid-area:nav;position:static!important;transform:none!important;display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px!important;width:100%!important;max-width:none!important;min-width:0!important;overflow:visible!important;margin:0!important;padding:4px!important;box-sizing:border-box}
 .app header.compact-global-header #nav button{display:flex!important;flex-direction:column;justify-content:center;align-items:center;gap:3px;min-height:56px;width:100%;min-width:0;padding:6px 2px!important;margin:0!important;white-space:normal!important;word-break:keep-all;font-size:clamp(10px,2.8vw,13px)!important;line-height:1.25;text-align:center;box-sizing:border-box}
 .speaky-nav-icon{font-size:19px;line-height:1.15}
 .speaky-authpanel{margin:12px 0;padding:15px;min-width:0;overflow-wrap:anywhere}
